@@ -1,0 +1,41 @@
+name: Legacy (XP/Vista/7)
+
+on:
+  push:
+    branches: [ master ]
+    paths:
+      - 'OptimizingDuck.Legacy/**'
+      - '.github/workflows/legacy.yml'
+  pull_request:
+    paths:
+      - 'OptimizingDuck.Legacy/**'
+      - '.github/workflows/legacy.yml'
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: OptimizingDuck.Legacy
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install MinGW-w64
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends g++-mingw-w64-i686 binutils-mingw-w64-i686 make
+
+      - name: Build
+        run: make
+
+      - name: Check Windows XP imports
+        run: ./check-imports.sh
+
+      # Uploaded as a workflow artifact only: a release asset named OptimizingDuck*.exe
+      # would be picked up by the main app's updater.
+      - name: Upload
+        uses: actions/upload-artifact@v6
+        with:
+          name: OptimizingDuckLegacy-x86
+          path: OptimizingDuck.Legacy/build/OptimizingDuckLegacy.exe

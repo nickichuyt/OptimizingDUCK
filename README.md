@@ -291,6 +291,7 @@ Open an [issue](https://github.com/itsfatduck/optimizerDuck/issues) on GitHub wi
 - **Backup system**: Local folder-based backup for every change, with one-click restore
 - **Discovery**: Optimization and Feature categories are discovered automatically via reflection + custom attributes, no manual registration needed
 - **No telemetry**: The app does not collect any user data
+- **Legacy edition**: A native 32-bit C++ build for Windows XP, Vista and 7 lives in [OptimizingDuck.Legacy](OptimizingDuck.Legacy/README.md)
 
 ---
 

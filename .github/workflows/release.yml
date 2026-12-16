@@ -159,7 +159,8 @@ jobs:
           Write-Host "::notice::Webhook sent successfully!"
 
   legacy:
-    runs-on: ubuntu-latest
+    # 24.04 pinned: newer MinGW runtimes import msvcrt functions that Windows XP lacks.
+    runs-on: ubuntu-24.04
     permissions:
       contents: write
 

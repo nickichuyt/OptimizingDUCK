@@ -3197,4 +3197,16 @@
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Edge 바로 가기를 삭제하는 중...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Windows N 에디션에 없는 Windows Media Player와 많은 앱 및 게임에 필요한 코덱 같은 미디어 구성 요소를 다운로드하여 설치합니다. 다시 시작해야 합니다.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Windows N 에디션 필요</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>이 항목은 미디어 구성 요소가 없는 Windows 10 1909 이상의 N 및 KN 에디션 전용입니다.</value>
+  </data>
 </root>

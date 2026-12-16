@@ -3198,4 +3198,16 @@ Cập nhật ngay để trải nghiệm các tính năng mới, cải tiến và
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Đang xóa lối tắt Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Tải xuống và cài đặt các thành phần đa phương tiện mà phiên bản Windows N thiếu, như Windows Media Player và codec mà nhiều ứng dụng, trò chơi cần. Cần khởi động lại.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Yêu cầu Windows phiên bản N</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Mục này chỉ dành cho các phiên bản N và KN của Windows 10 1909 trở lên, vốn không có thành phần đa phương tiện.</value>
+  </data>
 </root>

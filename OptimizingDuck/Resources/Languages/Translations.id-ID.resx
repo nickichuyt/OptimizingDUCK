@@ -3263,4 +3263,16 @@ Perbarui sekarang untuk menikmati fitur terbaru, peningkatan, dan perbaikan bug.
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Menghapus pintasan Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Mengunduh dan memasang komponen media yang tidak ada di edisi Windows N, seperti Windows Media Player dan codec yang dipakai banyak aplikasi dan game. Perlu restart.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Memerlukan Windows edisi N</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Item ini hanya untuk edisi N dan KN Windows 10 1909 atau lebih baru, yang tidak menyertakan komponen media.</value>
+  </data>
 </root>

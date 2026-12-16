@@ -3206,4 +3206,16 @@
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Удаление ярлыков Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Скачивает и устанавливает мультимедийные компоненты, которых нет в N-редакциях Windows, например проигрыватель Windows Media и кодеки, нужные многим приложениям и играм. Требуется перезагрузка.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Требуется N-редакция Windows</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Этот элемент предназначен только для N- и KN-редакций Windows 10 1909 или новее, поставляемых без мультимедийных компонентов.</value>
+  </data>
 </root>

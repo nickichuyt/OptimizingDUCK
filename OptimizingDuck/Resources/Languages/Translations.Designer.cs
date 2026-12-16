@@ -907,6 +907,24 @@ namespace OptimizingDuck.Resources.Languages {
         }
         
         /// <summary>
+        ///   Looks up a localized string similar to This item is only for Windows 10 1909 or later N and KN editions, which ship without media components..
+        /// </summary>
+        internal static string Condition_WindowsNEdition_Description {
+            get {
+                return ResourceManager.GetString("Condition.WindowsNEdition.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Windows N edition required.
+        /// </summary>
+        internal static string Condition_WindowsNEdition_Title {
+            get {
+                return ResourceManager.GetString("Condition.WindowsNEdition.Title", resourceCulture);
+            }
+        }
+        
+        /// <summary>
         ///   Looks up a localized string similar to This Windows build does not include the background Windows AI service..
         /// </summary>
         internal static string Condition_WsAiFabric_Description {
@@ -2244,6 +2262,24 @@ namespace OptimizingDuck.Resources.Languages {
         internal static string Customize_SystemFeatures_LongPathsEnabled_Recommendation_Reason {
             get {
                 return ResourceManager.GetString("Customize.SystemFeatures.LongPathsEnabled.Recommendation.Reason", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Downloads and installs the media components that Windows N editions lack, such as Windows Media Player and codecs used by many apps and games. A restart is required..
+        /// </summary>
+        internal static string Customize_SystemFeatures_MediaFeaturePack_Description {
+            get {
+                return ResourceManager.GetString("Customize.SystemFeatures.MediaFeaturePack.Description", resourceCulture);
+            }
+        }
+        
+        /// <summary>
+        ///   Looks up a localized string similar to Media Feature Pack.
+        /// </summary>
+        internal static string Customize_SystemFeatures_MediaFeaturePack_Name {
+            get {
+                return ResourceManager.GetString("Customize.SystemFeatures.MediaFeaturePack.Name", resourceCulture);
             }
         }
         

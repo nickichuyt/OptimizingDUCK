@@ -209,6 +209,65 @@ public class SystemFeatures : LocalizedObject, ICustomizeCategory
 
     [CustomizeSetting(
         Section = nameof(Sections.Developer),
+        Icon = SymbolRegular.MoviesAndTv24,
+        Condition = typeof(WindowsNEditionCondition)
+    )]
+    public class MediaFeaturePack : BaseCustomizeSetting
+    {
+        private const string CapabilityName = "Media.MediaFeaturePack~~~~0.0.1.0";
+
+        // DISM success codes: 0 = done, 3010 = done but a restart is required.
+        private const int ErrorSuccessRebootRequired = 3010;
+
+        // The capability is downloaded from Windows Update and can take several minutes.
+        private static readonly ProcessRunner LongRunner = new(30 * 60 * 1000);
+
+        public override Task<bool> GetStateAsync() =>
+            Task.Run(async () =>
+            {
+                // InstallPending counts as on: the change is staged until the next restart.
+                var script =
+                    "$c = Get-WindowsCapability -Online -Name 'Media.MediaFeaturePack*' | "
+                    + "Select-Object -First 1; "
+                    + "if ($c -and $c.State -like 'Install*') { 'on' } else { 'off' }";
+                var result = await LongRunner
+                    .RunAsync("powershell.exe", $"-NoProfile -NonInteractive -Command \"{script}\"")
+                    .ConfigureAwait(false);
+                return result.ExitCode == 0 && result.Stdout.Trim() == "on";
+            });
+
+        public override async Task<OpResult> ApplyAsync(object? value, OpCall call)
+        {
+            if (value is not bool isOn)
+                return OpResult.Success();
+
+            var verb = isOn ? "/add-capability" : "/remove-capability";
+            var result = await LongRunner
+                .RunAsync(
+                    "dism.exe",
+                    $"/online {verb} /capabilityname:{CapabilityName} /norestart",
+                    call.CancellationToken
+                )
+                .ConfigureAwait(false);
+
+            var description = $"DISM {verb} {CapabilityName} (exit {result.ExitCode})";
+            if (result.ExitCode is not (0 or ErrorSuccessRebootRequired))
+            {
+                var error = string.IsNullOrWhiteSpace(result.Stderr)
+                    ? result.Stdout.Trim()
+                    : result.Stderr.Trim();
+                call.Changes.Add(CapabilityName, description, false, error: error);
+                return OpResult.Fail("Failed to change the Media Feature Pack", error);
+            }
+
+            // Turning the toggle back is the undo path, so no revert step is stored.
+            call.Changes.AddIrreversible(CapabilityName, description);
+            return OpResult.Success();
+        }
+    }
+
+    [CustomizeSetting(
+        Section = nameof(Sections.Developer),
         Icon = SymbolRegular.WindowConsole20,
         Condition = typeof(Windows10_2004OrGreaterCondition)
     )]

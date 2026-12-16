@@ -3197,4 +3197,16 @@ En son özelliklerden, iyileştirmelerden ve hata düzeltmelerinden yararlanmak 
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Edge kısayolları siliniyor...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Windows N sürümlerinde bulunmayan, Windows Media Player ve birçok uygulama ile oyunun kullandığı codec'ler gibi medya bileşenlerini indirip kurar. Yeniden başlatma gerekir.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Windows N sürümü gerekli</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Bu öğe yalnızca medya bileşenleri olmadan gelen Windows 10 1909 veya üzeri N ve KN sürümleri içindir.</value>
+  </data>
 </root>

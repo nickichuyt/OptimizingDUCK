@@ -3206,4 +3206,16 @@ Mettez à jour pour profiter des dernières fonctionnalités, améliorations et 
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Suppression des raccourcis Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Télécharge et installe les composants multimédias absents des éditions N de Windows, comme le Lecteur Windows Media et les codecs utilisés par de nombreuses applications et jeux. Un redémarrage est nécessaire.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Édition N de Windows requise</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Cet élément concerne uniquement les éditions N et KN de Windows 10 1909 ou ultérieur, livrées sans composants multimédias.</value>
+  </data>
 </root>

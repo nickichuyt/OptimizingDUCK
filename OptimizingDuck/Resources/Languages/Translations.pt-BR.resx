@@ -3206,4 +3206,16 @@ Atualize agora para desfrutar das últimas funcionalidades, melhorias e correç�
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Removendo atalhos do Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Baixa e instala os componentes de mídia que faltam nas edições N do Windows, como o Windows Media Player e codecs usados por muitos apps e jogos. É necessário reiniciar.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Requer uma edição N do Windows</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Este item é apenas para edições N e KN do Windows 10 1909 ou posterior, que vêm sem componentes de mídia.</value>
+  </data>
 </root>

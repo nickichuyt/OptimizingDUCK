@@ -3263,4 +3263,16 @@
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>מוחק קיצורי דרך של Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>מוריד ומתקין את רכיבי המדיה שחסרים במהדורות Windows N, כגון Windows Media Player ורכיבי codec שאפליקציות ומשחקים רבים צריכים. נדרשת הפעלה מחדש.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>נדרשת מהדורת Windows N</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>פריט זה מיועד רק למהדורות N ו-KN של Windows 10 1909 ומעלה, שמגיעות ללא רכיבי מדיה.</value>
+  </data>
 </root>

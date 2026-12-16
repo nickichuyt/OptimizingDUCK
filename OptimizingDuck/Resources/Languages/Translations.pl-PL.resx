@@ -3206,4 +3206,16 @@ Zaktualizuj teraz, aby korzystać z najnowszych funkcji, ulepszeń i poprawek b�
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Usuwanie skrótów Edge...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Pobiera i instaluje składniki multimedialne, których brakuje w edycjach N systemu Windows, np. Windows Media Player i kodeki używane przez wiele aplikacji i gier. Wymagany jest restart.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Wymagana edycja N systemu Windows</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Ten element dotyczy tylko edycji N i KN systemu Windows 10 1909 lub nowszego, które nie mają składników multimedialnych.</value>
+  </data>
 </root>

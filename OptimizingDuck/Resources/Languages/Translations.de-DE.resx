@@ -3258,4 +3258,16 @@ Aktualisiere jetzt, um die neuesten Funktionen, Verbesserungen und Fehlerbehebun
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Edge-Verknüpfungen werden entfernt...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Lädt die Medienkomponenten herunter, die Windows-N-Editionen fehlen, etwa Windows Media Player und Codecs, die viele Apps und Spiele brauchen, und installiert sie. Ein Neustart ist erforderlich.</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Windows-N-Edition erforderlich</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>Dieser Eintrag ist nur für N- und KN-Editionen ab Windows 10 1909, denen die Medienkomponenten fehlen.</value>
+  </data>
 </root>

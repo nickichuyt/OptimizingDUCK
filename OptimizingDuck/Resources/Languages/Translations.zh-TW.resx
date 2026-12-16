@@ -3201,4 +3201,16 @@
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>正在刪除 Edge 捷徑...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>下載並安裝 Windows N 版缺少的媒體元件，例如 Windows Media Player 以及許多應用程式和遊戲所需的轉碼器。需要重新啟動。</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>需要 Windows N 版</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>此項目僅適用於 Windows 10 1909 或更新版本的 N 版和 KN 版，這些版本不含媒體元件。</value>
+  </data>
 </root>

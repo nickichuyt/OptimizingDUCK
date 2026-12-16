@@ -3198,4 +3198,16 @@
   <data name="Optimizer.BloatwareAndServices.RemoveMicrosoftEdge.Progress.Shortcuts" xml:space="preserve">
     <value>Edge のショートカットを削除しています...</value>
   </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Name" xml:space="preserve">
+    <value>Media Feature Pack</value>
+  </data>
+  <data name="Customize.SystemFeatures.MediaFeaturePack.Description" xml:space="preserve">
+    <value>Windows N エディションに含まれていない、Windows Media Player や多くのアプリやゲームが使うコーデックなどのメディア コンポーネントをダウンロードしてインストールします。再起動が必要です。</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Title" xml:space="preserve">
+    <value>Windows N エディションが必要</value>
+  </data>
+  <data name="Condition.WindowsNEdition.Description" xml:space="preserve">
+    <value>この項目は、メディア コンポーネントを含まない Windows 10 1909 以降の N および KN エディション専用です。</value>
+  </data>
 </root>

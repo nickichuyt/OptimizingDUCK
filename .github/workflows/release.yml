@@ -23,6 +23,9 @@ jobs:
     runs-on: windows-latest
     permissions:
       contents: write
+    env:
+      # Forks without the BotGhost secrets skip the Discord notification instead of failing.
+      NOTIFY_CONFIGURED: ${{ secrets.BOTGHOST_WEBHOOK_RELEASE_EVENT_ID != '' }}
 
     steps:
       - name: Checkout
@@ -132,7 +135,7 @@ jobs:
           exit 1
 
       - name: Send webhook notify
-        if: steps.verify_asset.outputs.verified == 'true' && inputs.skip_notify != true
+        if: steps.verify_asset.outputs.verified == 'true' && inputs.skip_notify != true && env.NOTIFY_CONFIGURED == 'true'
         shell: pwsh
         run: |
           $webhookUrl = "https://api.botghost.com/webhook/1124234779194298438/${{ secrets.BOTGHOST_WEBHOOK_RELEASE_EVENT_ID }}"
@@ -154,3 +157,44 @@ jobs:
             -Body $body
 
           Write-Host "::notice::Webhook sent successfully!"
+
+  legacy:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Install MinGW-w64
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends g++-mingw-w64-i686 binutils-mingw-w64-i686 make zip
+
+      - name: Build and check Windows XP imports
+        working-directory: OptimizingDuck.Legacy
+        run: make && ./check-imports.sh
+
+      - name: Resolve release tag
+        id: get_version
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          tag="${{ inputs.tag }}"
+          [ -n "$tag" ] || tag="${{ github.event.release.tag_name }}"
+          [ -n "$tag" ] || tag=$(gh release view --repo "$GITHUB_REPOSITORY" --json tagName --jq .tagName)
+          if [ -z "$tag" ]; then echo "::error::No release tag resolved"; exit 1; fi
+          echo "tag=$tag" >> "$GITHUB_OUTPUT"
+          echo "version=${tag#v}" >> "$GITHUB_OUTPUT"
+
+      # Zipped on purpose: a release asset named OptimizingDuck*.exe would be offered by
+      # the main app's updater.
+      - name: Package
+        run: zip -j "OptimizingDuckLegacy-x86-${{ steps.get_version.outputs.version }}.zip" OptimizingDuck.Legacy/build/OptimizingDuckLegacy.exe OptimizingDuck.Legacy/README.md
+
+      - name: Upload Release Asset
+        uses: softprops/action-gh-release@v3
+        with:
+          tag_name: ${{ steps.get_version.outputs.tag }}
+          files: ./OptimizingDuckLegacy-x86-${{ steps.get_version.outputs.version }}.zip
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

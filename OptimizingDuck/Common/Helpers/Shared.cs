@@ -27,7 +27,7 @@ public static class Shared
     public const string WebsiteURL = "https://optimizerduck.app/";
 
     /// <summary>The project's GitHub repository.</summary>
-    public const string GitHubRepoURL = "https://github.com/itsfatduck/optimizerDuck";
+    public const string GitHubRepoURL = "https://github.com/nickichuyt/OptimizingDUCK";
 
     /// <summary>The community page on the documentation site.</summary>
     public const string CommunityURL = "https://optimizerduck.app/docs/community";

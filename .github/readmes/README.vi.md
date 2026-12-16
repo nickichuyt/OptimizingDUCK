@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck là công cụ tối ưu Windows miễn phí, mã nguồn mở, tập trung vào hiệu năng, quyền riêng tư và sự đơn giản.**
+**OptimizingDuck là công cụ tối ưu Windows miễn phí, mã nguồn mở, tập trung vào hiệu năng, quyền riêng tư và sự đơn giản.**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ Lịch sử Star</summary>
 
-Nếu optimizerDuck giúp PC bạn ngon hơn, hãy cho repo một ⭐ và rủ thêm bạn bè xài cùng nhé.
+Nếu OptimizingDuck giúp PC bạn ngon hơn, hãy cho repo một ⭐ và rủ thêm bạn bè xài cùng nhé.
 Càng nhiều sao càng có động lực cải thiện công cụ.
 
 <p align="center">
@@ -63,13 +63,13 @@ Càng nhiều sao càng có động lực cải thiện công cụ.
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) là website chính thức duy nhất. Mọi tên miền khác đều là giả và không được mình xây dựng hay phát triển. Chỉ tải optimizerDuck từ website này hoặc kho GitHub chính thức [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck).
+> [optimizingduck.app](https://optimizerduck.app/) là website chính thức duy nhất. Mọi tên miền khác đều là giả và không được mình xây dựng hay phát triển. Chỉ tải OptimizingDuck từ website này hoặc kho GitHub chính thức [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck).
 
 ## Bắt đầu nhanh
 
 1. Tải về từ **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)**
 
-   Vào **Cài đặt > Hệ thống > Giới thiệu > Loại hệ thống** để kiểm tra. Trong mục **Assets**, tải `optimizerDuck-Windows-x64-…exe` nếu dùng Windows 64 bit trên CPU x64 (đa số máy Intel và AMD), hoặc `optimizerDuck-Windows-arm64-…exe` nếu dùng Windows 64 bit trên CPU ARM như Snapdragon.
+   Vào **Cài đặt > Hệ thống > Giới thiệu > Loại hệ thống** để kiểm tra. Trong mục **Assets**, tải `OptimizingDuck-Windows-x64-…exe` nếu dùng Windows 64 bit trên CPU x64 (đa số máy Intel và AMD), hoặc `OptimizingDuck-Windows-arm64-…exe` nếu dùng Windows 64 bit trên CPU ARM như Snapdragon.
 
 2. Chạy trực tiếp file `.exe`, không cần cài đặt
 3. Chọn các tối ưu bạn muốn, áp dụng và khởi động lại máy khi sẵn sàng
@@ -105,13 +105,13 @@ Càng nhiều sao càng có động lực cải thiện công cụ.
 
 ---
 
-## optimizerDuck làm gì & Tại sao lại quan trọng
+## OptimizingDuck làm gì & Tại sao lại quan trọng
 
 Windows chạy tốt ngay khi vừa cài xong. Tuy nhiên, một bản cài mới cũng đi kèm với các dịch vụ nền, telemetry, ứng dụng cài sẵn và tác vụ lên lịch vẫn tiếp tục chạy kể cả khi bạn không dùng đến. Những thứ này âm thầm ngốn tài nguyên như CPU, RAM, ổ cứng và mạng trong nền.
 
 Cùng lúc đó, rất nhiều cài đặt có thể cải thiện hiệu năng, giảm độ trễ hoặc mang lại trải nghiệm mượt mà hơn lại không được bật sẵn.
 
-optimizerDuck gom tất cả lại một chỗ. Nó giúp bạn tối ưu Windows, gỡ bỏ các thành phần không cần thiết, tùy chỉnh cài đặt hệ thống và quản lý các tính năng Windows phổ biến mà không cần lục lọi Registry, Group Policy hay PowerShell.
+OptimizingDuck gom tất cả lại một chỗ. Nó giúp bạn tối ưu Windows, gỡ bỏ các thành phần không cần thiết, tùy chỉnh cài đặt hệ thống và quản lý các tính năng Windows phổ biến mà không cần lục lọi Registry, Group Policy hay PowerShell.
 
 Nó cũng tích hợp sẵn các công cụ quản lý, cho bạn thấy cái gì đang chạy, gỡ những thứ không cần và khôi phục lại bất cứ lúc nào.
 
@@ -169,7 +169,7 @@ Tối ưu Windows đơn giản là giảm gánh nặng không cần thiết đ�
 
 Nó sẽ không thần kỳ tăng gấp đôi FPS, nhưng có thể giảm hoạt động nền, hạ độ trễ hệ thống, cải thiện độ phản hồi và giúp phần cứng hoạt động ổn định hơn.
 
-Đây cũng là một lý do nhiều người khuyên dùng Linux vì hiệu năng tốt hơn và ít ngốn tài nguyên hơn. Nếu bạn muốn ở lại Windows vì phần mềm quen thuộc và trải nghiệm dễ dùng, optimizerDuck sẽ giúp bạn có trải nghiệm tốt nhất có thể mà không cần chuyển hệ điều hành.
+Đây cũng là một lý do nhiều người khuyên dùng Linux vì hiệu năng tốt hơn và ít ngốn tài nguyên hơn. Nếu bạn muốn ở lại Windows vì phần mềm quen thuộc và trải nghiệm dễ dùng, OptimizingDuck sẽ giúp bạn có trải nghiệm tốt nhất có thể mà không cần chuyển hệ điều hành.
 
 ### Khi nào nên tối ưu Windows?
 
@@ -183,8 +183,8 @@ Chúng tôi khuyên bạn làm theo thứ tự sau:
 4. Cài tất cả **Optional Updates** (bản cập nhật tùy chọn).
 5. Mở **Microsoft Store** và cập nhật tất cả ứng dụng tích hợp sẵn.
 6. Cài phần mềm và game bạn hay dùng.
-7. Áp dụng các tối ưu optimizerDuck bạn muốn.
-8. Dùng các công cụ tích hợp của optimizerDuck để gỡ app thừa, dọn dẹp Windows và quản lý chương trình khởi động.
+7. Áp dụng các tối ưu OptimizingDuck bạn muốn.
+8. Dùng các công cụ tích hợp của OptimizingDuck để gỡ app thừa, dọn dẹp Windows và quản lý chương trình khởi động.
 
 Làm theo thứ tự này giúp tránh Windows hay driver tự động ghi đè lên tối ưu của bạn sau này.
 
@@ -192,7 +192,7 @@ Làm theo thứ tự này giúp tránh Windows hay driver tự động ghi đè 
 > Nhiều người dùng nâng cao chọn cách tạm thời tắt Windows Update sau khi thiết lập xong. Các bản cập nhật Windows lớn có thể khôi phục cài đặt gốc, cài lại một số thành phần hoặc ghi đè vài tối ưu. Nếu làm vậy, hãy nhớ bật Windows Update định kỳ để cài các bản vá bảo mật quan trọng trước khi tắt lại.
 
 > [!NOTE]
-> Mọi tối ưu trong optimizerDuck đều có thể thực hiện thủ công. Mục tiêu của optimizerDuck là giúp việc tối ưu Windows trở nên dễ dàng hơn, an toàn hơn và tiện lợi hơn.
+> Mọi tối ưu trong OptimizingDuck đều có thể thực hiện thủ công. Mục tiêu của OptimizingDuck là giúp việc tối ưu Windows trở nên dễ dàng hơn, an toàn hơn và tiện lợi hơn.
 
 ---
 
@@ -214,19 +214,19 @@ Xem [Chính sách bảo mật](../../PRIVACY.md) để biết chi tiết về c�
 > [!TIP]
 > Truy cập [FAQ trên Website](https://optimizerduck.app/docs/faq/general) để xem thêm câu hỏi và câu trả lời.
 
-### Dùng optimizerDuck có an toàn không?
+### Dùng OptimizingDuck có an toàn không?
 
-Có chứ. optimizerDuck là **mã nguồn mở** (GPL v3), nghĩa là ai cũng có thể tự xem code, kiểm tra hoặc tự build được. Mỗi bản release đều được **GitHub Actions** build tự động từ source công khai, không có vụ giấu giếm hay nhét file lạ vào sau khi build. Nếu không yên tâm thì bạn clone repo về, gõ `dotnet build` là ra file `.exe` ngay.
+Có chứ. OptimizingDuck là **mã nguồn mở** (GPL v3), nghĩa là ai cũng có thể tự xem code, kiểm tra hoặc tự build được. Mỗi bản release đều được **GitHub Actions** build tự động từ source công khai, không có vụ giấu giếm hay nhét file lạ vào sau khi build. Nếu không yên tâm thì bạn clone repo về, gõ `dotnet build` là ra file `.exe` ngay.
 
 Ứng dụng **hoàn toàn không** thu thập telemetry, thông tin sử dụng hay dữ liệu cá nhân gì hết. Xem thêm [Chính sách bảo mật](../../PRIVACY.md).
 
-### optimizerDuck có thực sự giúp máy chạy nhanh hơn, giảm lag hay tăng tốc mạng không?
+### OptimizingDuck có thực sự giúp máy chạy nhanh hơn, giảm lag hay tăng tốc mạng không?
 
 Hiệu quả tùy phần cứng, bản Windows và tác vụ bạn chạy. Mở phần chi tiết của từng tinh chỉnh để xem nó đổi gì và tham khảo từ đâu.
 
 ### Sao Windows SmartScreen / Defender lại báo động khi tải về?
 
-Tại optimizerDuck không có ký số (code-sign), vì cái chứng chỉ ký số mắc khủng khiếp với dự án mã nguồn mở. Windows mà gặp file `.exe` chưa ký tải từ mạng về thì SmartScreen mặc định hiện cảnh báo. Chuyện bình thường thôi, **không** có nghĩa là file độc hại đâu.
+Tại OptimizingDuck không có ký số (code-sign), vì cái chứng chỉ ký số mắc khủng khiếp với dự án mã nguồn mở. Windows mà gặp file `.exe` chưa ký tải từ mạng về thì SmartScreen mặc định hiện cảnh báo. Chuyện bình thường thôi, **không** có nghĩa là file độc hại đâu.
 
 Để qua mặt thì bấm **"Thông tin khác" > "Chạy"**. Nếu vẫn còn lo:
 
@@ -239,13 +239,13 @@ Nếu còn bản backup, dùng Hoàn tác để thử phục hồi các thay đ�
 
 ### Xài được trên Windows 10 và Windows 11 không?
 
-Được. optimizerDuck hỗ trợ **Windows 10/11 (x64 và ARM64)**.
+Được. OptimizingDuck hỗ trợ **Windows 10/11 (x64 và ARM64)**.
 
 ### Cần quyền admin không?
 
 Cần. Vì nó can thiệp vào cài đặt hệ thống với registry Windows, nên bắt buộc phải chạy với quyền quản trị viên.
 
-### optimizerDuck có thu thập dữ liệu của mình không?
+### OptimizingDuck có thu thập dữ liệu của mình không?
 
 Không. Trong app không có cái gì gọi là telemetry, phân tích hay gửi dữ liệu về đâu hết. Nó chạy ngoại tuyến hoàn toàn, không gửi gì đi cả.
 
@@ -262,7 +262,7 @@ Lỗi hiển thị của Task Manager khi gặp power plan không mặc định,
 
 ### Ứng dụng không khởi động được hoặc bị treo khi mở
 
-Hãy chắc chắn bạn đang chạy với quyền **Quản trị viên (Administrator)**. optimizerDuck yêu cầu quyền cao để hoạt động. Nếu vẫn bị treo, hãy tải bản mới nhất từ [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); bản cũ có thể không tương thích với phiên bản Windows của bạn.
+Hãy chắc chắn bạn đang chạy với quyền **Quản trị viên (Administrator)**. OptimizingDuck yêu cầu quyền cao để hoạt động. Nếu vẫn bị treo, hãy tải bản mới nhất từ [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); bản cũ có thể không tương thích với phiên bản Windows của bạn.
 
 ### Thay đổi không có hiệu lực sau khi áp dụng
 
@@ -270,7 +270,7 @@ Một số tối ưu yêu cầu **khởi động lại hệ thống** để áp 
 
 ### File hoàn tác bị thiếu hoặc hỏng
 
-File hoàn tác được lưu trong `%LocalAppData%\optimizerDuck\Revert\`. Nếu file vô tình bị xóa hoặc hỏng, bạn có thể khôi phục từ bản sao lưu hoặc tạo **Điểm khôi phục hệ thống (System Restore Point)** từ trước để dự phòng.
+File hoàn tác được lưu trong `%LocalAppData%\OptimizingDuck\Revert\`. Nếu file vô tình bị xóa hoặc hỏng, bạn có thể khôi phục từ bản sao lưu hoặc tạo **Điểm khôi phục hệ thống (System Restore Point)** từ trước để dự phòng.
 
 ### Windows Update đặt lại cài đặt của tôi
 
@@ -298,7 +298,7 @@ Hãy mở một [issue](https://github.com/itsfatduck/optimizerDuck/issues) trê
 
 ### [Tài liệu chính thức](https://optimizerduck.app/docs/guides/getting-started)
 
-Hướng dẫn từng bước, chi tiết các tối ưu và mẹo xài optimizerDuck hiệu quả.
+Hướng dẫn từng bước, chi tiết các tối ưu và mẹo xài OptimizingDuck hiệu quả.
 
 ---
 
@@ -315,7 +315,7 @@ Báo bug, thêm tối ưu mới, cải thiện tài liệu hay đóng góp bản
 >
 > <a href="https://discord.gg/tDUBDCYw9Q"><img src="https://discord.com/api/guilds/1091675679994675240/widget.png?style=banner2" alt="Discord Banner 2"/></a>
 
-Nếu optimizerDuck có ích cho PC của bạn:
+Nếu OptimizingDuck có ích cho PC của bạn:
 
 - ⭐ Star repo
 - 💬 Vào Discord trao đổi
@@ -335,14 +335,14 @@ Báo lỗi, góp ý tính năng, dịch thuật hay kể cả chỉ là kể tr�
 
 ## Tuyên bố miễn trừ trách nhiệm
 
-optimizerDuck được cung cấp **"nguyên trạng"**, không bảo hành dưới bất kỳ hình thức nào.
+OptimizingDuck được cung cấp **"nguyên trạng"**, không bảo hành dưới bất kỳ hình thức nào.
 
 Bằng cách sử dụng công cụ này, bạn đồng ý rằng tác giả không chịu trách nhiệm về sự mất ổn định hệ thống, mất dữ liệu hoặc các vấn đề do phần mềm bên thứ ba hoặc thay đổi từ người dùng.
 
 Luôn tạo **điểm khôi phục** trước khi áp dụng thay đổi.
 
 > [!NOTE]
-> optimizerDuck sửa đổi cài đặt hệ thống và registry Windows. Tự chịu rủi ro khi sử dụng. Chúng tôi khuyến nghị sao lưu dữ liệu quan trọng và tạo điểm khôi phục trước khi thực hiện thay đổi.
+> OptimizingDuck sửa đổi cài đặt hệ thống và registry Windows. Tự chịu rủi ro khi sử dụng. Chúng tôi khuyến nghị sao lưu dữ liệu quan trọng và tạo điểm khôi phục trước khi thực hiện thay đổi.
 >
 > Xem [Điều khoản dịch vụ](../../TERMS.md), [Chính sách bảo mật](../../PRIVACY.md) và [Tuyên bố miễn trừ](../../DISCLAIMER.md) để biết thêm.
 
@@ -366,6 +366,6 @@ Luôn tạo **điểm khôi phục** trước khi áp dụng thay đổi.
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[Quay lại đầu trang](#optimizerduck)
+[Quay lại đầu trang](#optimizingduck)
 
 </div>

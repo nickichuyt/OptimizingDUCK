@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck adalah alat optimasi Windows yang gratis, open-source, dan berfokus pada performa, privasi, serta kesederhanaan.**
+**OptimizingDuck adalah alat optimasi Windows yang gratis, open-source, dan berfokus pada performa, privasi, serta kesederhanaan.**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ Riwayat Bintang (Star History)</summary>
 
-Jika optimizerDuck membantu meningkatkan PC Anda, pertimbangkan untuk memberikan repo ini ⭐ dan membagikannya kepada orang lain.
+Jika OptimizingDuck membantu meningkatkan PC Anda, pertimbangkan untuk memberikan repo ini ⭐ dan membagikannya kepada orang lain.
 Setiap bintang membantu memotivasi peningkatan di masa mendatang.
 
 <p align="center">
@@ -63,13 +63,13 @@ Setiap bintang membantu memotivasi peningkatan di masa mendatang.
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) adalah satu-satunya situs web resmi. Domain lain adalah tiruan dan tidak dibangun atau dikelola oleh saya. Unduh optimizerDuck hanya dari situs ini atau repositori resmi GitHub [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck).
+> [optimizingduck.app](https://optimizerduck.app/) adalah satu-satunya situs web resmi. Domain lain adalah tiruan dan tidak dibangun atau dikelola oleh saya. Unduh OptimizingDuck hanya dari situs ini atau repositori resmi GitHub [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck).
 
 ## Mulai Cepat
 
 1. Unduh dari **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)**
 
-   Periksa **Pengaturan > Sistem > Tentang > Jenis sistem**. Di **Assets**, pilih `optimizerDuck-Windows-x64-…exe` untuk Windows 64 bit dengan prosesor x64 (sebagian besar PC Intel dan AMD), atau `optimizerDuck-Windows-arm64-…exe` untuk Windows 64 bit dengan prosesor ARM seperti Snapdragon.
+   Periksa **Pengaturan > Sistem > Tentang > Jenis sistem**. Di **Assets**, pilih `OptimizingDuck-Windows-x64-…exe` untuk Windows 64 bit dengan prosesor x64 (sebagian besar PC Intel dan AMD), atau `OptimizingDuck-Windows-arm64-…exe` untuk Windows 64 bit dengan prosesor ARM seperti Snapdragon.
 
 2. Jalankan `.exe` secara langsung, tidak perlu instalasi
 3. Pilih optimasi yang Anda inginkan, terapkan, dan restart PC Anda jika sudah siap
@@ -105,13 +105,13 @@ Setiap bintang membantu memotivasi peningkatan di masa mendatang.
 
 ---
 
-## Apa yang Dilakukan optimizerDuck & Mengapa Itu Penting
+## Apa yang Dilakukan OptimizingDuck & Mengapa Itu Penting
 
 Windows berfungsi dengan sangat baik saat pertama kali digunakan. Namun, instalasi baru juga mencakup layanan latar belakang, telemetri, aplikasi prainstal, dan tugas terjadwal yang terus berjalan bahkan jika Anda tidak pernah menggunakannya. Semua ini mengonsumsi sumber daya sistem seperti CPU, RAM, disk, dan jaringan di latar belakang.
 
 Pada saat yang sama, banyak pengaturan yang dapat meningkatkan performa, mengurangi latensi, atau memberikan pengalaman yang lebih mulus tidak diaktifkan secara default.
 
-optimizerDuck menyatukan semuanya di satu tempat. Alat ini membantu Anda mengoptimalkan Windows, menghapus komponen yang tidak diperlukan, menyesuaikan pengaturan sistem, dan mengelola fitur Windows umum tanpa harus menggali Registry, Group Policy, atau PowerShell.
+OptimizingDuck menyatukan semuanya di satu tempat. Alat ini membantu Anda mengoptimalkan Windows, menghapus komponen yang tidak diperlukan, menyesuaikan pengaturan sistem, dan mengelola fitur Windows umum tanpa harus menggali Registry, Group Policy, atau PowerShell.
 
 Alat ini juga dilengkapi dengan fungsi manajemen bawaan, memungkinkan Anda melihat apa yang sedang berjalan, menghapus apa yang tidak Anda perlukan, dan memulihkan perubahan kapan saja.
 
@@ -169,7 +169,7 @@ Mengoptimalkan Windows pada dasarnya adalah tentang mengurangi beban berlebih (o
 
 Ini tidak akan secara ajaib menggandakan FPS Anda, tetapi dapat mengurangi aktivitas latar belakang, menurunkan latensi sistem, meningkatkan responsivitas, dan membantu perangkat keras Anda berkinerja lebih konsisten.
 
-Ini juga salah satu alasan mengapa banyak orang merekomendasikan Linux untuk performa yang lebih baik dan overhead sistem yang lebih rendah. Jika Anda lebih suka bertahan dengan Windows karena kompatibilitas perangkat lunak dan pengalamannya yang familier, optimizerDuck membantu Anda mendapatkan pengalaman terbaik tanpa harus beralih sistem operasi.
+Ini juga salah satu alasan mengapa banyak orang merekomendasikan Linux untuk performa yang lebih baik dan overhead sistem yang lebih rendah. Jika Anda lebih suka bertahan dengan Windows karena kompatibilitas perangkat lunak dan pengalamannya yang familier, OptimizingDuck membantu Anda mendapatkan pengalaman terbaik tanpa harus beralih sistem operasi.
 
 ### Kapan saya harus mengoptimalkan Windows?
 
@@ -183,8 +183,8 @@ Kami merekomendasikan urutan berikut:
 4. Instal semua **Pembaruan Opsional (Optional Updates)**.
 5. Buka **Microsoft Store** dan perbarui semua aplikasi bawaan.
 6. Instal perangkat lunak dan game yang biasa Anda gunakan.
-7. Terapkan optimasi optimizerDuck pilihan Anda.
-8. Gunakan alat bawaan optimizerDuck untuk menghapus aplikasi yang tidak perlu, membersihkan Windows, dan mengelola program startup.
+7. Terapkan optimasi OptimizingDuck pilihan Anda.
+8. Gunakan alat bawaan OptimizingDuck untuk menghapus aplikasi yang tidak perlu, membersihkan Windows, dan mengelola program startup.
 
 Mengikuti urutan ini membantu menghindari pembaruan Windows atau driver menimpa optimasi Anda di kemudian hari.
 
@@ -192,13 +192,13 @@ Mengikuti urutan ini membantu menghindari pembaruan Windows atau driver menimpa 
 > Banyak pengguna tingkat lanjut memilih untuk menonaktifkan Pembaruan Windows (Windows Update) otomatis untuk sementara waktu setelah menyelesaikan penyiapan mereka. Pembaruan Windows yang besar dapat mengembalikan pengaturan default, menginstal ulang komponen tertentu, atau membatalkan beberapa optimasi. Jika Anda melakukan ini, ingatlah untuk mengaktifkan kembali Pembaruan Windows secara berkala guna menginstal pembaruan keamanan penting sebelum menonaktifkannya lagi.
 
 > [!NOTE]
-> Setiap optimasi yang disediakan oleh optimizerDuck juga dapat dilakukan secara manual. Tujuan optimizerDuck hanyalah untuk membuat optimasi Windows menjadi lebih mudah, lebih aman, dan lebih nyaman.
+> Setiap optimasi yang disediakan oleh OptimizingDuck juga dapat dilakukan secara manual. Tujuan OptimizingDuck hanyalah untuk membuat optimasi Windows menjadi lebih mudah, lebih aman, dan lebih nyaman.
 
 ---
 
 ## Keamanan
 
-Mengubah pengaturan sistem membawa risiko. optimizerDuck dibangun di seputar kemampuan untuk dipulihkan dan kendali pengguna.
+Mengubah pengaturan sistem membawa risiko. OptimizingDuck dibangun di seputar kemampuan untuk dipulihkan dan kendali pengguna.
 
 Lihat [Kebijakan Privasi (Privacy Policy)](../../PRIVACY.md) untuk detail tentang praktik data kami.
 
@@ -214,19 +214,19 @@ Lihat [Kebijakan Privasi (Privacy Policy)](../../PRIVACY.md) untuk detail tentan
 > [!TIP]
 > Kunjungi [Website FAQ](https://optimizerduck.app/docs/faq/general) kami untuk lebih banyak pertanyaan dan jawaban.
 
-### Apakah optimizerDuck aman digunakan?
+### Apakah OptimizingDuck aman digunakan?
 
-Ya. optimizerDuck sepenuhnya **open-source** (GPL v3), yang berarti siapa pun dapat memeriksa, mengaudit, atau membuat kode sumbernya sendiri. Setiap rilis dibuat secara otomatis oleh **GitHub Actions** dari sumber publik; tidak ada modifikasi tersembunyi, tidak ada binari tidak bertanda tangan yang disuntikkan setelah proses build. Jika Anda mau, Anda dapat mengkloning repo dan mem-build `.exe` sendiri dengan satu perintah `dotnet build`.
+Ya. OptimizingDuck sepenuhnya **open-source** (GPL v3), yang berarti siapa pun dapat memeriksa, mengaudit, atau membuat kode sumbernya sendiri. Setiap rilis dibuat secara otomatis oleh **GitHub Actions** dari sumber publik; tidak ada modifikasi tersembunyi, tidak ada binari tidak bertanda tangan yang disuntikkan setelah proses build. Jika Anda mau, Anda dapat mengkloning repo dan mem-build `.exe` sendiri dengan satu perintah `dotnet build`.
 
 Aplikasi ini **tidak** mengumpulkan telemetri, data penggunaan, atau informasi pribadi apa pun. Lihat [Kebijakan Privasi](../../PRIVACY.md).
 
-### Apakah optimizerDuck benar-benar meningkatkan performa, mengurangi latensi, atau mempercepat jaringan saya?
+### Apakah OptimizingDuck benar-benar meningkatkan performa, mengurangi latensi, atau mempercepat jaringan saya?
 
 Dampaknya bergantung pada perangkat keras, versi Windows, dan beban kerja. Lihat detail tiap penyesuaian untuk mengetahui target dan sumbernya.
 
 ### Mengapa Windows SmartScreen / Defender menandai unduhan ini?
 
-optimizerDuck tidak ditandatangani dengan kode (code-signed) karena sertifikat penandatanganan kode mahal untuk proyek open-source. Saat Windows menemukan file eksekusi yang tidak ditandatangani yang diunduh dari internet, SmartScreen secara default menampilkan peringatan. Hal ini normal dan **tidak** berarti file tersebut tidak aman.
+OptimizingDuck tidak ditandatangani dengan kode (code-signed) karena sertifikat penandatanganan kode mahal untuk proyek open-source. Saat Windows menemukan file eksekusi yang tidak ditandatangani yang diunduh dari internet, SmartScreen secara default menampilkan peringatan. Hal ini normal dan **tidak** berarti file tersebut tidak aman.
 
 Untuk melewatinya, klik **"Info lebih lanjut" (More info) > "Tetap jalankan" (Run anyway)**. Jika Anda masih khawatir:
 
@@ -239,13 +239,13 @@ Gunakan Revert jika ada cadangan untuk mencoba memulihkan perubahan yang tercata
 
 ### Apakah ini berfungsi di Windows 10 dan Windows 11?
 
-Ya. optimizerDuck mendukung **Windows 10/11 (x64 dan ARM64)**.
+Ya. OptimizingDuck mendukung **Windows 10/11 (x64 dan ARM64)**.
 
 ### Apakah saya memerlukan hak istimewa administrator?
 
-Ya. optimizerDuck mengubah pengaturan sistem dan registri Windows, sehingga memerlukan hak administrator untuk dijalankan.
+Ya. OptimizingDuck mengubah pengaturan sistem dan registri Windows, sehingga memerlukan hak administrator untuk dijalankan.
 
-### Apakah optimizerDuck mengumpulkan data saya?
+### Apakah OptimizingDuck mengumpulkan data saya?
 
 Tidak. Aplikasi ini tidak berisi telemetri, analitik, atau fungsionalitas phone-home sama sekali. Ini berjalan sepenuhnya offline dan tidak mengirim data apa pun ke mana pun.
 
@@ -262,7 +262,7 @@ Ada bug tampilan Task Manager yang diketahui terpicu oleh paket daya non-default
 
 ### Aplikasi gagal dimulai atau mogok (crash) saat diluncurkan
 
-Pastikan Anda menjalankan sebagai **Administrator**. optimizerDuck membutuhkan hak istimewa yang ditingkatkan. Jika masih crash, unduh versi terbaru dari [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); build yang kedaluwarsa mungkin tidak kompatibel dengan versi Windows Anda.
+Pastikan Anda menjalankan sebagai **Administrator**. OptimizingDuck membutuhkan hak istimewa yang ditingkatkan. Jika masih crash, unduh versi terbaru dari [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); build yang kedaluwarsa mungkin tidak kompatibel dengan versi Windows Anda.
 
 ### Perubahan sepertinya tidak berlaku setelah diterapkan
 
@@ -270,7 +270,7 @@ Beberapa optimasi memerlukan **restart sistem** agar sepenuhnya berlaku. Jika pe
 
 ### File revert hilang atau rusak
 
-File revert disimpan di `%LocalAppData%\optimizerDuck\Revert\`. Jika file secara tidak sengaja terhapus atau rusak, Anda dapat memulihkannya dari cadangan atau membuat **Titik Pemulihan Sistem** sebelumnya sebagai opsi cadangan.
+File revert disimpan di `%LocalAppData%\OptimizingDuck\Revert\`. Jika file secara tidak sengaja terhapus atau rusak, Anda dapat memulihkannya dari cadangan atau membuat **Titik Pemulihan Sistem** sebelumnya sebagai opsi cadangan.
 
 ### Windows Update menyetel ulang pengaturan saya
 
@@ -315,7 +315,7 @@ Laporan bug, optimasi baru, peningkatan dokumentasi, dan terjemahan semuanya dis
 >
 > <a href="https://discord.gg/tDUBDCYw9Q"><img src="https://discord.com/api/guilds/1091675679994675240/widget.png?style=banner2" alt="Discord Banner 2"/></a>
 
-Jika optimizerDuck membantu PC Anda:
+Jika OptimizingDuck membantu PC Anda:
 
 - ⭐ Beri bintang (Star) repo ini
 - 💬 Bergabung dengan Discord untuk dukungan
@@ -335,14 +335,14 @@ Laporan bug, saran fitur, terjemahan, dan berbagi pengalaman Anda, semuanya memb
 
 ## Penafian
 
-optimizerDuck disediakan **"apa adanya"**, tanpa jaminan apa pun.
+OptimizingDuck disediakan **"apa adanya"**, tanpa jaminan apa pun.
 
 Dengan menggunakan alat ini, Anda setuju bahwa pembuatnya tidak bertanggung jawab atas ketidakstabilan sistem, hilangnya data, atau masalah yang disebabkan oleh perangkat lunak pihak ketiga atau modifikasi pengguna.
 
 Selalu buat **titik pemulihan (restore point)** sebelum menerapkan perubahan.
 
 > [!NOTE]
-> optimizerDuck mengubah pengaturan sistem dan registri Windows. Gunakan dengan risiko Anda sendiri. Kami menyarankan untuk mencadangkan data penting dan membuat titik pemulihan sebelum membuat perubahan.
+> OptimizingDuck mengubah pengaturan sistem dan registri Windows. Gunakan dengan risiko Anda sendiri. Kami menyarankan untuk mencadangkan data penting dan membuat titik pemulihan sebelum membuat perubahan.
 >
 > Lihat [Ketentuan Layanan](../../TERMS.md), [Kebijakan Privasi](../../PRIVACY.md), dan [Penafian](../../DISCLAIMER.md) untuk informasi lebih lanjut.
 
@@ -366,6 +366,6 @@ Selalu buat **titik pemulihan (restore point)** sebelum menerapkan perubahan.
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[Kembali ke atas](#optimizerduck)
+[Kembali ke atas](#optimizingduck)
 
 </div>

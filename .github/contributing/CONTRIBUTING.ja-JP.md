@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
 [English](../../CONTRIBUTING.md) | **日本語** | [Türkçe](CONTRIBUTING.tr-TR.md)
 
@@ -12,7 +12,7 @@
 
 <h1 id="introduction">はじめに</h1>
 
-**.NET 10 上の WPF で構築された、無料のオープンソース Windows 最適化ツール**である **optimizerDuck** への貢献ありがとうございます。
+**.NET 10 上の WPF で構築された、無料のオープンソース Windows 最適化ツール**である **OptimizingDuck** への貢献ありがとうございます。
 
 以下のような形でお手伝いいただけます：
 
@@ -49,8 +49,8 @@ dotnet --version
 
 ```bash
 # まず GitHub でリポジトリをフォークし、自分のフォークをクローンします
-git clone https://github.com/<your-username>/optimizerDuck.git
-cd optimizerDuck
+git clone https://github.com/<your-username>/OptimizingDuck.git
+cd OptimizingDuck
 
 # メインリポジトリと同期するために upstream を追加します
 git remote add upstream https://github.com/itsfatduck/optimizerDuck.git
@@ -65,16 +65,16 @@ git checkout -b feature/your-feature-name
 
 ```bash
 # 依存関係を復元
-dotnet restore optimizerDuck.slnx
+dotnet restore OptimizingDuck.slnx
 
 # ビルド（CI は Release、Debug でも動作します）
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
 
 # テストを実行
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # アプリを実行（システム設定を変更するため管理者権限のプロンプトが必要）
-dotnet run --project optimizerDuck/optimizerDuck.csproj
+dotnet run --project OptimizingDuck/OptimizingDuck.csproj
 
 # CSharpier でコードを整形
 csharpier format .
@@ -110,10 +110,10 @@ publish.bat portable --no-pause   # 最後に一時停止しない（CI 向け�
 <h3 id="solution-structure">ソリューション構成</h3>
 
 ```
-optimizerDuck.slnx                          # ソリューションファイル（.slnx 形式）
-├── optimizerDuck/                          # メイン WPF アプリ（net10.0-windows）
+OptimizingDuck.slnx                          # ソリューションファイル（.slnx 形式）
+├── OptimizingDuck/                          # メイン WPF アプリ（net10.0-windows）
 │   ├── App.xaml.cs                         # DI 登録、スタートアップ、テーマ、ログ
-│   ├── optimizerDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
+│   ├── OptimizingDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
 │   ├── app.manifest                        # requireAdministrator UAC レベル
 │   │
 │   ├── Domain/                             # 純粋なモデル、インターフェイス、属性（WPF 依存なし）
@@ -193,11 +193,11 @@ optimizerDuck.slnx                          # ソリューションファイル�
 │   │   └── Windows/                        # MainWindow
 │   │
 │   └── Resources/                          # 画像、埋め込みアセット、ローカライズ
-│       ├── Embedded/                       # Icons/ と PowerPlans/（optimizerDuck.pow）
+│       ├── Embedded/                       # Icons/ と PowerPlans/（OptimizingDuck.pow）
 │       ├── Images/                         # Duck.png, GitHub ロゴ, Discord ロゴ
 │       └── Languages/                      # Translations.resx（デフォルト）+ ロケール版
 │
-└── optimizerDuck.Test/                     # xUnit v3 テストプロジェクト（InternalsVisibleTo）
+└── OptimizingDuck.Test/                     # xUnit v3 テストプロジェクト（InternalsVisibleTo）
 ```
 
 > **上のツリーを厳密な仕様として参照しないでください。** これは地図であり仕様ではありません — フォルダやファイルは進化します。迷ったら実際のフォルダを確認してください。本セクション末尾の「プロジェクト構造」も参照してください。
@@ -206,11 +206,11 @@ optimizerDuck.slnx                          # ソリューションファイル�
 
 | 判断 | 理由 |
 |---|---|
-| **リフレクションによる自動検出** | DI 登録配列を更新する必要がありません。`ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` が `optimizerDuck.*` アセンブリをスキャンします。新しい最適化や設定は自動的に検出されます。 |
+| **リフレクションによる自動検出** | DI 登録配列を更新する必要がありません。`ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` が `OptimizingDuck.*` アセンブリをスキャンします。新しい最適化や設定は自動的に検出されます。 |
 | **プロバイダーサービス** | ステートレスなサービス（`RegistryService`、`ScheduledTaskService`、`ServiceProcessService`）は **static** です — 明示的な `OpCall`（`context`）で直接呼びます。`ShellService`（+ `ProcessRunner`）は DI シングルトンです（ライブ設定状態を持つ）。ドメインコードは `context.Shell`（`ShellService`）を使います。例外：`PowerPlanService` は lean な DI シングルトンです（読み取りは id のみ、書き込みは `ILogger?` のみで何も記録しません。名前付き record 結果）。記録は `PowerPlanChanges` がエッジで行います。 |
-| **ファイルベースのリバート追跡** | 適用状態 = ディスク上にファイルが存在する（`%localappdata%\optimizerDuck\Revert\{id}.json`）。データベースは使用しません。`File.Replace()` によるアトミック書き込み。 |
+| **ファイルベースのリバート追跡** | 適用状態 = ディスク上にファイルが存在する（`%localappdata%\OptimizingDuck\Revert\{id}.json`）。データベースは使用しません。`File.Replace()` によるアトミック書き込み。 |
 | **条件システム（フェイルオープン）** | 最適化や設定は互換性条件を宣言できます。評価の失敗がアイテムを隠すことはありません — [条件システム](#the-condition-system) を参照。 |
-| **統合スタイルのテスト** | 実際のファイルシステム、実際のレジストリ（`HKCU\Software\TestOptimizerDuck*` 配下）、実際のプロセス実行。モックライブラリは使用せず、手書きのテストダブルのみ。 |
+| **統合スタイルのテスト** | 実際のファイルシステム、実際のレジストリ（`HKCU\Software\TestOptimizingDuck*` 配下）、実際のプロセス実行。モックライブラリは使用せず、手書きのテストダブルのみ。 |
 | **非同期サービスメソッド** | 外部プロセスを実行するプロバイダーメソッドは非同期（`*Async` サフィックス）。最適化の `ApplyAsync` では `async`/`await` で UI の応答性を保ちます。 |
 | **静的な WMI ヘルパー** | `WmiHelper.Initialize()` が起動時に実行され、異常終了時の WMI クリーンアップハンドラを登録します。 |
 | **保留中の変更トラッキング** | `App.HasPendingChanges` が未リバートの最適化を追跡。終了時に PC/Explorer 再起動または終了のオプションを表示します。 |
@@ -219,8 +219,8 @@ optimizerDuck.slnx                          # ソリューションファイル�
 
 信頼できる構造は次の 3 か所にあり、移動やリネームの際は常に同期を保つ必要があります：
 
-1. **ディスク上のフォルダ** — `optimizerDuck/`（アプリ）と `optimizerDuck.Test/`（テスト）。これ以外のトップレベルプロジェクトディレクトリはありません。
-2. **`optimizerDuck.csproj`** — 埋め込みリソース、画像、パッケージ参照。
+1. **ディスク上のフォルダ** — `OptimizingDuck/`（アプリ）と `OptimizingDuck.Test/`（テスト）。これ以外のトップレベルプロジェクトディレクトリはありません。
+2. **`OptimizingDuck.csproj`** — 埋め込みリソース、画像、パッケージ参照。
 3. **`App.xaml.cs`** — DI 登録と起動シーケンス。
 
 これら 2 つのプロジェクトフォルダ以外のトップレベルディレクトリを作成**しないでください**。
@@ -238,7 +238,7 @@ optimizerDuck.slnx                          # ソリューションファイル�
 | **バグ修正** | クラッシュ修正、ロジックエラー、UI の問題 | 任意の場所 |
 | **翻訳** | 新しい言語の追加や既存翻訳の修正 | `Resources/Languages/Translations.*.resx` |
 | **ドキュメント** | README、CONTRIBUTING など | `*.md` ファイル |
-| **テスト** | 新規・既存のテストの追加・レビュー | `optimizerDuck.Test/` |
+| **テスト** | 新規・既存のテストの追加・レビュー | `OptimizingDuck.Test/` |
 
 ---
 
@@ -1037,7 +1037,7 @@ await context.Shell.CMDAsync("powercfg /h off", context, "powercfg /h on");
 | パターン | 詳細 |
 |---|---|
 | **モックライブラリなし** | すべてのテストダブルはインターフェイスを実装する手書きクラス |
-| **実際の I/O** | 実際のファイルシステム（リバート JSON ファイル）、実際のレジストリ（`HKCU\Software\TestOptimizerDuck*`）、実際のプロセス実行（CMD、PowerShell） |
+| **実際の I/O** | 実際のファイルシステム（リバート JSON ファイル）、実際のレジストリ（`HKCU\Software\TestOptimizingDuck*`）、実際のプロセス実行（CMD、PowerShell） |
 | **クリーンアップ** | `try/finally` または `IDisposable` でテスト成果物を削除 |
 | **命名** | `{Method}_{Scenario}_{ExpectedResult}` — 例: `ApplyAsync_Success_PersistsRevertDataFile` |
 | **ログ記録** | DI ログパラメータには `NullLogger<T>.Instance` / `NullLoggerFactory.Instance` を使用 |
@@ -1046,7 +1046,7 @@ await context.Shell.CMDAsync("powercfg /h off", context, "powercfg /h on");
 <h3 id="test-structure-jp">テスト構成</h3>
 
 ```
-optimizerDuck.Test/
+OptimizingDuck.Test/
 ├── Common/Helpers/
 ├── Domain/
 │   ├── Customize/
@@ -1065,13 +1065,13 @@ optimizerDuck.Test/
 
 ```bash
 # ビルド後
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # ビルド + テストを一度に
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release
 
 # 名前で単一テストを実行
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
 ```
 
 <h3 id="ci-integration-jp">CI 統合</h3>
@@ -1079,9 +1079,9 @@ dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
 CI パイプライン（`.github/workflows/ci.yml`）は以下を実行します：
 
 ```bash
-dotnet restore optimizerDuck.slnx
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
+dotnet restore OptimizingDuck.slnx
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
 ```
 
 `--blame-hang --blame-hang-timeout 30s` フラグにより、テストが 30 秒以上ハングしないことを保証します。これは実 Windows サービスとやり取りする統合スタイルのテストにとって重要です。
@@ -1198,7 +1198,7 @@ public class MyOptimizationTests
 - `TaskScheduler.UnobservedTaskException` — 未監視のタスク例外を捕捉
 - `DispatcherUnhandledException` — 未処理の UI スレッド例外を捕捉
 
-クラッシュの詳細はすべて `%localappdata%\optimizerDuck\Crashes\crash_*.log` に記録されます。
+クラッシュの詳細はすべて `%localappdata%\OptimizingDuck\Crashes\crash_*.log` に記録されます。
 
 ---
 
@@ -1217,7 +1217,7 @@ public class MyOptimizationTests
 
 アプリは**17言語**を同梱しており、その数は増え続けています。ここに列挙すると古くなってしまうため、代わりに次を確認してください：
 
-- **ロケールファイル自体**：`optimizerDuck/Resources/Languages/` — 言語ごとに `Translations.{locale}.resx` が 1 つ、英語のデフォルトとして `Translations.resx` があります。
+- **ロケールファイル自体**：`OptimizingDuck/Resources/Languages/` — 言語ごとに `Translations.{locale}.resx` が 1 つ、英語のデフォルトとして `Translations.resx` があります。
 - **単一の真実の情報源**：`Domain/UI/SupportedLanguages.cs` — `SupportedLanguages.All` が UI に表示される言語の正式なリストです（`SettingsViewModel` と `LegalDialogViewModel` が使用）。リストを重複させないでください。
 
 <h3 id="adding-a-new-language-jp">新しい言語の追加</h3>
@@ -1309,10 +1309,10 @@ XAML：
 
    ```bash
    # 1. ビルド
-   dotnet build optimizerDuck.slnx --configuration Release
+   dotnet build OptimizingDuck.slnx --configuration Release
 
    # 2. テスト
-   dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+   dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
    # 3. 整形
    csharpier format .
@@ -1346,7 +1346,7 @@ XAML：
 
 <h1 id="issue-guidelines">Issue ガイドライン</h1>
 
-- **バグ報告**：Bug Report テンプレートを使用。再現手順、期待/実際の動作、`%localappdata%\optimizerDuck\optimizerDuck.log` のログ + システム仕様を含めてください。
+- **バグ報告**：Bug Report テンプレートを使用。再現手順、期待/実際の動作、`%localappdata%\OptimizingDuck\OptimizingDuck.log` のログ + システム仕様を含めてください。
 - **機能リクエスト**：ユースケース、解決する問題、動作の仕方を説明します。
 - **最適化の提案**：レジストリパス、サービス名、CLI コマンドを含めます。ドキュメントや信頼できる情報源へのリンクを付けます。
 - **質問**：GitHub Discussions または [Discord](https://discord.gg/tDUBDCYw9Q) を利用してください。
@@ -1386,7 +1386,7 @@ XAML：
 
 <h3>テスト後にリバートデータファイルがない</h3>
 
-リバートデータを確認するテストは `%localappdata%\optimizerDuck\Revert\` のファイルを期待します。テストのクリーンアップは `finally` ブロックで実行されます — アサーションがクリーンアップの前に実行されることを確認してください。
+リバートデータを確認するテストは `%localappdata%\OptimizingDuck\Revert\` のファイルを期待します。テストのクリーンアップは `finally` ブロックで実行されます — アサーションがクリーンアップの前に実行されることを確認してください。
 
 <h3>最適化の適用中に UI がフリーズする</h3>
 
@@ -1422,7 +1422,7 @@ uuidgen
 <h3>クラッシュセーフティの仕組み</h3>
 
 - リバートファイルはアトミック書き込み（`.tmp` + `File.Replace`）。
-- クラッシュログは `%localappdata%\optimizerDuck\Crashes\crash_*.log` に書き込み。
+- クラッシュログは `%localappdata%\OptimizingDuck\Crashes\crash_*.log` に書き込み。
 - `WmiHelper.Initialize()` が起動時に異常終了の WMI クリーンアップを登録。
 - `App.xaml.cs` が 3 つのグローバル例外ハンドラを登録。
 
@@ -1438,11 +1438,11 @@ uuidgen
 
 <h2 id="license">ライセンス</h2>
 
-optimizerDuck に貢献することにより、あなたの貢献はプロジェクトの [GPL v3 ライセンス](../../LICENSE) の下でライセンスされることに同意したものとみなされます。
+OptimizingDuck に貢献することにより、あなたの貢献はプロジェクトの [GPL v3 ライセンス](../../LICENSE) の下でライセンスされることに同意したものとみなされます。
 
 ---
 
-<p><i>optimizerDuck をより良くしてくれてありがとう。</i></p>
+<p><i>OptimizingDuck をより良くしてくれてありがとう。</i></p>
 
 [![Contributors](https://contrib.rocks/image?repo=itsfatduck/optimizerDuck)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 

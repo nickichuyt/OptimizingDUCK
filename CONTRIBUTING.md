@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://optimizerduck.app/"><img src="./.github/assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="./.github/assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
 **English** | [日本語](.github/contributing/CONTRIBUTING.ja-JP.md) | [Türkçe](.github/contributing/CONTRIBUTING.tr-TR.md)
 
@@ -12,7 +12,7 @@
 
 # Introduction
 
-Thanks for contributing to **optimizerDuck** — a free, open-source Windows optimization tool built with WPF on .NET 10.
+Thanks for contributing to **OptimizingDuck** — a free, open-source Windows optimization tool built with WPF on .NET 10.
 
 You can help in many ways:
 
@@ -49,8 +49,8 @@ dotnet --version
 
 ```bash
 # Fork on GitHub first, then clone your fork
-git clone https://github.com/<your-username>/optimizerDuck.git
-cd optimizerDuck
+git clone https://github.com/<your-username>/OptimizingDuck.git
+cd OptimizingDuck
 
 # Add upstream remote to sync with the main repo
 git remote add upstream https://github.com/itsfatduck/optimizerDuck.git
@@ -65,16 +65,16 @@ The solution uses the `.slnx` format (XML-based solution file, not `.sln`).
 
 ```bash
 # Restore dependencies
-dotnet restore optimizerDuck.slnx
+dotnet restore OptimizingDuck.slnx
 
 # Build (CI uses Release, Debug works too)
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
 
 # Run tests
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # Run the app (needs an elevated prompt — it modifies system settings)
-dotnet run --project optimizerDuck/optimizerDuck.csproj
+dotnet run --project OptimizingDuck/OptimizingDuck.csproj
 
 # Format code with CSharpier
 csharpier format .
@@ -110,10 +110,10 @@ Before your first contribution:
 ### Solution Structure
 
 ```
-optimizerDuck.slnx                          # Solution file (.slnx format)
-├── optimizerDuck/                          # Main WPF app (net10.0-windows)
+OptimizingDuck.slnx                          # Solution file (.slnx format)
+├── OptimizingDuck/                          # Main WPF app (net10.0-windows)
 │   ├── App.xaml.cs                         # DI registration, startup, theme, logging
-│   ├── optimizerDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
+│   ├── OptimizingDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
 │   ├── app.manifest                        # requireAdministrator UAC level
 │   │
 │   ├── Domain/                             # Pure models, interfaces, attributes (no WPF deps)
@@ -193,11 +193,11 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 │   │   └── Windows/                        # MainWindow
 │   │
 │   └── Resources/                          # Images, embedded assets, localization
-│       ├── Embedded/                       # Icons/ and PowerPlans/ (optimizerDuck.pow)
+│       ├── Embedded/                       # Icons/ and PowerPlans/ (OptimizingDuck.pow)
 │       ├── Images/                         # Duck.png, GitHub logos, Discord logo
 │       └── Languages/                      # Translations.resx (default) + locale variants
 │
-└── optimizerDuck.Test/                     # xUnit v3 test project (InternalsVisibleTo)
+└── OptimizingDuck.Test/                     # xUnit v3 test project (InternalsVisibleTo)
 ```
 
 > **Don't rely on the tree above as a hard reference.** It's a map, not a specification — folders and files evolve. When in doubt, look at the actual folders. See the [Project Structure](#project-structure) note at the end of this section.
@@ -206,11 +206,11 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 
 | Decision | Rationale |
 |---|---|
-| **Reflection-based discovery** | No DI registration arrays to update. `ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` scans `optimizerDuck.*` assemblies. New optimizations/settings are auto-discovered. |
+| **Reflection-based discovery** | No DI registration arrays to update. `ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` scans `OptimizingDuck.*` assemblies. New optimizations/settings are auto-discovered. |
 | **Provider services** | Stateless services (`RegistryService`, `ScheduledTaskService`, `ServiceProcessService`) are **static** — call them directly, passing the explicit `OpCall` (`context`). `ShellService` is a DI singleton (it holds the live shell timeout) and reaches optimizations as `context.Shell`. Exception: `PowerPlanService` is a lean DI singleton — reads take ids, writes take `ILogger?` and record nothing (named record results); `PowerPlanChanges` records at the edge instead. |
-| **File-based revert tracking** | Applied state = file exists on disk (`%localappdata%\optimizerDuck\Revert\{id}.json`). No database. Atomic writes via `File.Replace()`. |
+| **File-based revert tracking** | Applied state = file exists on disk (`%localappdata%\OptimizingDuck\Revert\{id}.json`). No database. Atomic writes via `File.Replace()`. |
 | **Condition system (fail-open)** | Optimizations and settings can declare compatibility conditions. Evaluation failures never hide an item — see [The Condition System](#the-condition-system). |
-| **Integration-style tests** | Real filesystem, real registry (under `HKCU\Software\TestOptimizerDuck*`), real process execution. No mocking libraries — hand-written test doubles only. |
+| **Integration-style tests** | Real filesystem, real registry (under `HKCU\Software\TestOptimizingDuck*`), real process execution. No mocking libraries — hand-written test doubles only. |
 | **Async service methods** | Provider methods that run external processes are async (`*Async` suffix). Optimization `ApplyAsync` methods should use `async`/`await` to keep the UI responsive. |
 | **Static WMI helper** | `WmiHelper.Initialize()` runs at startup to register WMI cleanup handlers for abnormal process termination. |
 | **Pending changes tracking** | `App.HasPendingChanges` tracks whether applied optimizations haven't been reverted. The app warns on close with options to restart PC/Explorer or exit. |
@@ -219,8 +219,8 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 
 The authoritative structure lives in three places, all of which should be kept in sync when you move or rename things:
 
-1. **Folders on disk** — `optimizerDuck/` (the app) and `optimizerDuck.Test/` (tests). There are no other top-level project directories.
-2. **`optimizerDuck.csproj`** — embedded resources, images, package references.
+1. **Folders on disk** — `OptimizingDuck/` (the app) and `OptimizingDuck.Test/` (tests). There are no other top-level project directories.
+2. **`OptimizingDuck.csproj`** — embedded resources, images, package references.
 3. **`App.xaml.cs`** — DI registrations and startup sequence.
 
 Do **not** create top-level directories outside these two project folders.
@@ -238,7 +238,7 @@ Do **not** create top-level directories outside these two project folders.
 | **Bug Fixes** | Crash fixes, logic errors, UI issues | Anywhere |
 | **Translations** | New languages or fixing existing translations | `Resources/Languages/Translations.*.resx` |
 | **Documentation** | README, CONTRIBUTING, etc. | `*.md` files |
-| **Testing** | Adding/reviewing tests for existing or new optimizations | `optimizerDuck.Test/` |
+| **Testing** | Adding/reviewing tests for existing or new optimizations | `OptimizingDuck.Test/` |
 
 ---
 
@@ -539,7 +539,7 @@ item level never appears in the record of the run:
 
 End `ApplyAsync` with `return context.Changes.ToApplyResult();`. A run that recorded no change is
 reported as nothing to do rather than as a failure, and `OptimizationService` writes what the run
-did to `%LocalAppData%\optimizerDuck\History\{id}.json`, so the details view can show it after
+did to `%LocalAppData%\OptimizingDuck\History\{id}.json`, so the details view can show it after
 a restart.
 
 ### Localization Keys
@@ -1060,7 +1060,7 @@ services.AddSingleton<IRegistryWatcher, RegistryWatcher>();
 
 # Revert System
 
-Every applied optimization creates a JSON file at `%localappdata%\optimizerDuck\Revert\{optimizationId}.json`.
+Every applied optimization creates a JSON file at `%localappdata%\OptimizingDuck\Revert\{optimizationId}.json`.
 
 ### How It Works
 
@@ -1147,7 +1147,7 @@ Tests use **xUnit v3** and follow an integration-style approach with real I/O.
 | Pattern | Detail |
 |---|---|
 | **No mocking libraries** | All test doubles are hand-written classes implementing interfaces |
-| **Real I/O** | Real filesystem (revert JSON files), real registry (`HKCU\Software\TestOptimizerDuck*`), real process execution (CMD, PowerShell) |
+| **Real I/O** | Real filesystem (revert JSON files), real registry (`HKCU\Software\TestOptimizingDuck*`), real process execution (CMD, PowerShell) |
 | **Cleanup** | Use `try/finally` or `IDisposable` for test artifact cleanup |
 | **Naming** | `{Method}_{Scenario}_{ExpectedResult}` — e.g., `ApplyAsync_Success_PersistsRevertDataFile` |
 | **Logging** | Use `NullLogger<T>.Instance` / `NullLoggerFactory.Instance` for DI logging parameters |
@@ -1156,7 +1156,7 @@ Tests use **xUnit v3** and follow an integration-style approach with real I/O.
 ### Test Structure
 
 ```
-optimizerDuck.Test/
+OptimizingDuck.Test/
 ├── Common/Helpers/
 ├── Domain/
 │   ├── Customize/
@@ -1175,13 +1175,13 @@ Mirror the app's structure: tests for `Services/OptimizationServices/` go in `Se
 
 ```bash
 # After building
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # Build + test in one step
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release
 
 # Run a single test by name
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
 ```
 
 ### CI Integration
@@ -1189,9 +1189,9 @@ dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
 The CI pipeline (`.github/workflows/ci.yml`) runs:
 
 ```bash
-dotnet restore optimizerDuck.slnx
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
+dotnet restore OptimizingDuck.slnx
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
 ```
 
 The `--blame-hang --blame-hang-timeout 30s` flags ensure tests don't hang longer than 30 seconds, which is critical for integration-style tests that interact with real Windows services.
@@ -1308,7 +1308,7 @@ public class MyOptimizationTests
 - `TaskScheduler.UnobservedTaskException` — catches unobserved task exceptions
 - `DispatcherUnhandledException` — catches unhandled UI thread exceptions
 
-All crash details are logged to `%localappdata%\optimizerDuck\Crashes\crash_*.log`.
+All crash details are logged to `%localappdata%\OptimizingDuck\Crashes\crash_*.log`.
 
 ---
 
@@ -1327,7 +1327,7 @@ All user-facing strings live in `Resources/Languages/Translations.resx` (the Eng
 
 The app ships with **17 languages** and the list keeps growing. Instead of listing them here (which would go stale), check:
 
-- **The locale files themselves**: `optimizerDuck/Resources/Languages/` — one `Translations.{locale}.resx` per language, plus `Translations.resx` as the English default.
+- **The locale files themselves**: `OptimizingDuck/Resources/Languages/` — one `Translations.{locale}.resx` per language, plus `Translations.resx` as the English default.
 - **The single source of truth**: `Domain/UI/SupportedLanguages.cs` — `SupportedLanguages.All` is the authoritative list shown in the UI (used by `SettingsViewModel` and `LegalDialogViewModel`). Do not duplicate the list.
 
 ### Adding a New Language
@@ -1419,10 +1419,10 @@ In XAML:
 
    ```bash
    # 1. Build
-   dotnet build optimizerDuck.slnx --configuration Release
+   dotnet build OptimizingDuck.slnx --configuration Release
 
    # 2. Test
-   dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+   dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
    # 3. Format
    csharpier format .
@@ -1456,7 +1456,7 @@ In XAML:
 
 # Issue Guidelines
 
-- **Bug reports**: Use the Bug Report template. Include steps to reproduce, expected vs actual behavior, and logs from `%localappdata%\optimizerDuck\optimizerDuck.log` + system specs.
+- **Bug reports**: Use the Bug Report template. Include steps to reproduce, expected vs actual behavior, and logs from `%localappdata%\OptimizingDuck\OptimizingDuck.log` + system specs.
 - **Feature requests**: Describe the use case, the problem it solves, and how it should work.
 - **Optimization suggestions**: Include registry paths, service names, or CLI commands. Link to documentation or credible sources.
 - **Questions**: Use GitHub Discussions or join the [Discord server](https://discord.gg/tDUBDCYw9Q).
@@ -1496,7 +1496,7 @@ Checklist:
 
 ### No revert data file after testing
 
-Tests that check revert data expect files in `%localappdata%\optimizerDuck\Revert\`. Test cleanup runs in `finally` blocks — make sure assertions run before cleanup.
+Tests that check revert data expect files in `%localappdata%\OptimizingDuck\Revert\`. Test cleanup runs in `finally` blocks — make sure assertions run before cleanup.
 
 ### UI freezes when applying an optimization
 
@@ -1532,7 +1532,7 @@ Check that the optimization's `Id` GUID hasn't changed. Revert files are keyed b
 ### How does the app handle crash safety?
 
 - Revert files use atomic writes (`.tmp` + `File.Replace`).
-- Crash logging writes to `%localappdata%\optimizerDuck\Crashes\crash_*.log`.
+- Crash logging writes to `%localappdata%\OptimizingDuck\Crashes\crash_*.log`.
 - `WmiHelper.Initialize()` at startup registers WMI cleanup for abnormal termination.
 - `App.xaml.cs` registers 3 global exception handlers.
 
@@ -1548,11 +1548,11 @@ Contributors with merged PRs are listed in release notes. If you contribute sign
 
 ## License
 
-By contributing to optimizerDuck, you agree that your contributions will be licensed under the project's [GPL v3 License](./LICENSE).
+By contributing to OptimizingDuck, you agree that your contributions will be licensed under the project's [GPL v3 License](./LICENSE).
 
 ---
 
-<p><i>Thanks for making optimizerDuck better.</i></p>
+<p><i>Thanks for making OptimizingDuck better.</i></p>
 
 [![Contributors](https://contrib.rocks/image?repo=itsfatduck/optimizerDuck)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 

@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Afişi" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Afişi" title="OptimizingDuck"/></a>
 
 [English](../../CONTRIBUTING.md) | [日本語](CONTRIBUTING.ja-JP.md) | **Türkçe**
 
@@ -12,7 +12,7 @@
 
 <h1 id="introduction">Giriş</h1>
 
-**.NET 10 üzerinde WPF ile oluşturulmuş ücretsiz, açık kaynaklı bir Windows optimizasyon aracı** olan **optimizerDuck**'a katkıda bulunduğunuz için teşekkür ederiz.
+**.NET 10 üzerinde WPF ile oluşturulmuş ücretsiz, açık kaynaklı bir Windows optimizasyon aracı** olan **OptimizingDuck**'a katkıda bulunduğunuz için teşekkür ederiz.
 
 Birçok şekilde yardımcı olabilirsiniz:
 
@@ -49,8 +49,8 @@ dotnet --version
 
 ```bash
 # Önce GitHub'da depoyu forklayın, ardından kendi çatalınızı klonlayın
-git clone https://github.com/<kullanici-adiniz>/optimizerDuck.git
-cd optimizerDuck
+git clone https://github.com/<kullanici-adiniz>/OptimizingDuck.git
+cd OptimizingDuck
 
 # Ana depo ile senkronize kalmak için upstream remote ekleyin
 git remote add upstream https://github.com/itsfatduck/optimizerDuck.git
@@ -65,16 +65,16 @@ git checkout -b feature/sizin-ozellik-adiniz
 
 ```bash
 # Bağımlılıkları geri yükle
-dotnet restore optimizerDuck.slnx
+dotnet restore OptimizingDuck.slnx
 
 # Derle (CI Release kullanır, Debug da çalışır)
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
 
 # Testleri çalıştır
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # Uygulamayı çalıştır (sistem ayarlarını değiştirdiği için yükseltilmiş komut istemi gerekir)
-dotnet run --project optimizerDuck/optimizerDuck.csproj
+dotnet run --project OptimizingDuck/OptimizingDuck.csproj
 
 # CSharpier ile kodu biçimlendir
 csharpier format .
@@ -110,10 +110,10 @@ publish.bat portable --no-pause   # Sonunda duraklamaz (CI dostu)
 <h3 id="solution-structure">Çözüm Yapısı</h3>
 
 ```
-optimizerDuck.slnx                          # Solution file (.slnx format)
-├── optimizerDuck/                          # Main WPF app (net10.0-windows)
+OptimizingDuck.slnx                          # Solution file (.slnx format)
+├── OptimizingDuck/                          # Main WPF app (net10.0-windows)
 │   ├── App.xaml.cs                         # DI registration, startup, theme, logging
-│   ├── optimizerDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
+│   ├── OptimizingDuck.csproj                # TFM: net10.0-windows10.0.17763.0, UseWPF=true
 │   ├── app.manifest                        # requireAdministrator UAC level
 │   │
 │   ├── Domain/                             # Pure models, interfaces, attributes (no WPF deps)
@@ -193,11 +193,11 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 │   │   └── Windows/                        # MainWindow
 │   │
 │   └── Resources/                          # Images, embedded assets, localization
-│       ├── Embedded/                       # Icons/ and PowerPlans/ (optimizerDuck.pow)
+│       ├── Embedded/                       # Icons/ and PowerPlans/ (OptimizingDuck.pow)
 │       ├── Images/                         # Duck.png, GitHub logos, Discord logo
 │       └── Languages/                      # Translations.resx (default) + locale variants
 │
-└── optimizerDuck.Test/                     # xUnit v3 test project (InternalsVisibleTo)
+└── OptimizingDuck.Test/                     # xUnit v3 test project (InternalsVisibleTo)
 ```
 
 > **Yukarıdaki ağacı katı bir referans olarak almayın.** Bu bir haritadır, şartname değildir — klasörler ve dosyalar gelişir. Şüpheye düştüğünüzde gerçek klasörlere bakın. Bu bölümün sonundaki [Proje Yapısı](#project-structure) notuna da bakın.
@@ -206,11 +206,11 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 
 | Karar | Gerekçe |
 |---|---|
-| **Yansıma tabanlı keşif** | Güncellenecek DI kayıt dizisi yok. `ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` `optimizerDuck.*` derlemelerini tarar. Yeni optimizasyonlar/ayarlar otomatik keşfedilir. |
+| **Yansıma tabanlı keşif** | Güncellenecek DI kayıt dizisi yok. `ReflectionHelper.FindImplementationsInLoadedAssemblies<T>()` `OptimizingDuck.*` derlemelerini tarar. Yeni optimizasyonlar/ayarlar otomatik keşfedilir. |
 | **Sağlayıcı hizmetler** | Durumsuz hizmetler (`RegistryService`, `ScheduledTaskService`, `ServiceProcessService`) **statik**tir — açık `OpCall` (`context`) ile doğrudan çağırın. `ShellService` (+ `ProcessRunner`) DI singleton'dır (canlı ayar durumuna sahiptir); domain kodu `Shell` özelliğini kullanır. İstisna: `PowerPlanService` yalın bir DI singleton'dır. Okumalar id alır, yazmalar yalnızca `ILogger?` alır ve hiçbir şey kaydetmez (adlandırılmış record sonuçları). Kaydı kenarda `PowerPlanChanges` yapar. |
-| **Dosya tabanlı geri alma takibi** | Uygulanma durumu = diskte dosya var (`%localappdata%\optimizerDuck\Revert\{id}.json`). Veritabanı yok. `File.Replace()` ile atomik yazma. |
+| **Dosya tabanlı geri alma takibi** | Uygulanma durumu = diskte dosya var (`%localappdata%\OptimizingDuck\Revert\{id}.json`). Veritabanı yok. `File.Replace()` ile atomik yazma. |
 | **Koşul sistemi (açık kalma)** | Optimizasyonlar ve ayarlar uyumluluk koşulları bildirebilir. Değerlendirme hataları asla bir öğeyi gizlemez — [Koşul Sistemi](#the-condition-system) bölümüne bakın. |
-| **Entegrasyon tarzı testler** | Gerçek dosya sistemi, gerçek kayıt defteri (`HKCU\Software\TestOptimizerDuck*` altında), gerçek süreç yürütme. Mock kütüphanesi yok — yalnızca elle yazılmış test ikizleri. |
+| **Entegrasyon tarzı testler** | Gerçek dosya sistemi, gerçek kayıt defteri (`HKCU\Software\TestOptimizingDuck*` altında), gerçek süreç yürütme. Mock kütüphanesi yok — yalnızca elle yazılmış test ikizleri. |
 | **Asenkron hizmet metotları** | Harici süreç çalıştıran sağlayıcı metotları asenkrondur (`*Async` eki). Optimizasyon `ApplyAsync` metotları, UI'nın duyarlı kalması için `async`/`await` kullanmalıdır. |
 | **Statik WMI yardımcısı** | `WmiHelper.Initialize()` başlangıçta çalışır ve anormal sonlanma için WMI temizleme işleyicilerini kaydeder. |
 | **Bekleyen değişiklik takibi** | `App.HasPendingChanges`, geri alınmamış optimizasyonları izler. Uygulama kapanırken PC/Explorer'ı yeniden başlatma veya çıkış seçenekleri sunar. |
@@ -219,8 +219,8 @@ optimizerDuck.slnx                          # Solution file (.slnx format)
 
 Yetkili yapı üç yerde bulunur; bir şeyi taşıdığınızda veya yeniden adlandırdığınızda bunların hepsi senkron tutulmalıdır:
 
-1. **Diskteki klasörler** — `optimizerDuck/` (uygulama) ve `optimizerDuck.Test/` (testler). Başka üst düzey proje dizini yoktur.
-2. **`optimizerDuck.csproj`** — gömülü kaynaklar, resimler, paket referansları.
+1. **Diskteki klasörler** — `OptimizingDuck/` (uygulama) ve `OptimizingDuck.Test/` (testler). Başka üst düzey proje dizini yoktur.
+2. **`OptimizingDuck.csproj`** — gömülü kaynaklar, resimler, paket referansları.
 3. **`App.xaml.cs`** — DI kayıtları ve başlangıç sırası.
 
 Bu iki proje klasörünün dışında üst düzey dizin oluşturmayın.
@@ -238,7 +238,7 @@ Bu iki proje klasörünün dışında üst düzey dizin oluşturmayın.
 | **Hata Düzeltmeleri** | Çökme düzeltmeleri, mantık hataları, UI sorunları | Herhangi bir yer |
 | **Çeviriler** | Yeni diller veya mevcut çevirileri düzeltme | `Resources/Languages/Translations.*.resx` |
 | **Dokümantasyon** | README, CONTRIBUTING vb. | `*.md` dosyaları |
-| **Test Etme** | Mevcut veya yeni optimizasyonlar için test ekleme/gözden geçirme | `optimizerDuck.Test/` |
+| **Test Etme** | Mevcut veya yeni optimizasyonlar için test ekleme/gözden geçirme | `OptimizingDuck.Test/` |
 
 ---
 
@@ -957,7 +957,7 @@ services.AddSingleton<IRegistryWatcher, RegistryWatcher>();
 
 <h1 id="revert-system">Geri Alma Sistemi</h1>
 
-Uygulanan her optimizasyon `%localappdata%\optimizerDuck\Revert\{optimizationId}.json` konumunda bir JSON dosyası oluşturur.
+Uygulanan her optimizasyon `%localappdata%\OptimizingDuck\Revert\{optimizationId}.json` konumunda bir JSON dosyası oluşturur.
 
 <h3 id="how-it-works-tr">Nasıl Çalışır</h3>
 
@@ -1053,7 +1053,7 @@ Testler **xUnit v3** kullanır ve gerçek I/O ile entegrasyon tarzı bir yaklaş
 | Desen | Detay |
 |---|---|
 | **Mock kütüphanesi yok** | Tüm test ikizleri arayüzleri uygulayan elle yazılmış sınıflardır |
-| **Gerçek I/O** | Gerçek dosya sistemi (geri alma JSON dosyaları), gerçek kayıt defteri (`HKCU\Software\TestOptimizerDuck*`), gerçek süreç yürütme (CMD, PowerShell) |
+| **Gerçek I/O** | Gerçek dosya sistemi (geri alma JSON dosyaları), gerçek kayıt defteri (`HKCU\Software\TestOptimizingDuck*`), gerçek süreç yürütme (CMD, PowerShell) |
 | **Temizlik** | Test artefakt temizliği için `try/finally` veya `IDisposable` kullanın |
 | **Adlandırma** | `{Method}_{Scenario}_{ExpectedResult}` — örn. `ApplyAsync_Success_PersistsRevertDataFile` |
 | **Günlük** | DI günlük parametreleri için `NullLogger<T>.Instance` / `NullLoggerFactory.Instance` kullanın |
@@ -1062,7 +1062,7 @@ Testler **xUnit v3** kullanır ve gerçek I/O ile entegrasyon tarzı bir yaklaş
 <h3 id="test-structure-tr">Test Yapısı</h3>
 
 ```
-optimizerDuck.Test/
+OptimizingDuck.Test/
 ├── Common/Helpers/
 ├── Domain/
 │   ├── Customize/
@@ -1081,13 +1081,13 @@ Uygulamanın yapısını yansıtın: `Services/OptimizationServices/` testleri `
 
 ```bash
 # Derlemeden sonra
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
 # Derleme + testi tek adımda
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release
 
 # Ada göre tek bir test çalıştır
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --filter "FullyQualifiedName~TestName"
 ```
 
 <h3 id="ci-integration-tr">CI Entegrasyonu</h3>
@@ -1095,9 +1095,9 @@ dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release
 CI hattı (`.github/workflows/ci.yml`) şunları çalıştırır:
 
 ```bash
-dotnet restore optimizerDuck.slnx
-dotnet build optimizerDuck.slnx --configuration Release --no-restore
-dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
+dotnet restore OptimizingDuck.slnx
+dotnet build OptimizingDuck.slnx --configuration Release --no-restore
+dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build --blame-hang --blame-hang-timeout 30s
 ```
 
 `--blame-hang --blame-hang-timeout 30s` bayrakları, testlerin 30 saniyeden uzun süre asılı kalmamasını sağlar; bu, gerçek Windows hizmetleriyle etkileşime giren entegrasyon tarzı testler için kritiktir.
@@ -1215,7 +1215,7 @@ public class MyOptimizationTests
 - `TaskScheduler.UnobservedTaskException` — gözlemlenmemiş görev istisnalarını yakalar
 - `DispatcherUnhandledException` — işlenmemiş UI iş parçacığı istisnalarını yakalar
 
-Tüm çökme ayrıntıları `%localappdata%\optimizerDuck\Crashes\crash_*.log` konumuna kaydedilir.
+Tüm çökme ayrıntıları `%localappdata%\OptimizingDuck\Crashes\crash_*.log` konumuna kaydedilir.
 
 ---
 
@@ -1234,7 +1234,7 @@ Kullanıcıya dönük tüm dizeler `Resources/Languages/Translations.resx` (İng
 
 Uygulama **17 dil** ile gelir ve liste büyümeye devam eder. Burada listelemek yerine şunlara bakın:
 
-- **Yerel ayar dosyalarının kendisi**: `optimizerDuck/Resources/Languages/` — her dil için bir `Translations.{locale}.resx`, İngilizce varsayılan olarak da `Translations.resx`.
+- **Yerel ayar dosyalarının kendisi**: `OptimizingDuck/Resources/Languages/` — her dil için bir `Translations.{locale}.resx`, İngilizce varsayılan olarak da `Translations.resx`.
 - **Tek doğruluk kaynağı**: `Domain/UI/SupportedLanguages.cs` — `SupportedLanguages.All` UI'da gösterilen dillerin yetkili listesidir (`SettingsViewModel` ve `LegalDialogViewModel` tarafından kullanılır). Listeyi çoğaltmayın.
 
 <h3 id="adding-a-new-language-tr">Yeni Dil Ekleme</h3>
@@ -1326,10 +1326,10 @@ XAML içinde:
 
    ```bash
    # 1. Derle
-   dotnet build optimizerDuck.slnx --configuration Release
+   dotnet build OptimizingDuck.slnx --configuration Release
 
    # 2. Test
-   dotnet test optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build
+   dotnet test OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build
 
    # 3. Biçimlendir
    csharpier format .
@@ -1363,7 +1363,7 @@ XAML içinde:
 
 <h1 id="issue-guidelines">Sorun (Issue) Yönergeleri</h1>
 
-- **Hata raporları**: Hata Raporu şablonunu kullanın. Yeniden üretme adımlarını, beklenen ve gerçekleşen davranışı, `%localappdata%\optimizerDuck\optimizerDuck.log` günlüklerini + sistem özelliklerini ekleyin.
+- **Hata raporları**: Hata Raporu şablonunu kullanın. Yeniden üretme adımlarını, beklenen ve gerçekleşen davranışı, `%localappdata%\OptimizingDuck\OptimizingDuck.log` günlüklerini + sistem özelliklerini ekleyin.
 - **Özellik istekleri**: Kullanım durumunu, çözdüğü sorunu ve nasıl çalışması gerektiğini açıklayın.
 - **Optimizasyon önerileri**: Kayıt defteri yollarını, hizmet adlarını veya CLI komutlarını ekleyin. Dokümantasyona veya güvenilir kaynaklara bağlantı verin.
 - **Sorular**: GitHub Discussions'ı kullanın veya [Discord](https://discord.gg/tDUBDCYw9Q) sunucusuna katılın.
@@ -1403,7 +1403,7 @@ Kontrol listesi:
 
 <h3>Testten sonra geri alma veri dosyası yok</h3>
 
-Geri alma verisini kontrol eden testler `%localappdata%\optimizerDuck\Revert\` içindeki dosyaları bekler. Test temizliği `finally` bloklarında çalışır — önermelerin (assertions) temizlikten önce çalıştığından emin olun.
+Geri alma verisini kontrol eden testler `%localappdata%\OptimizingDuck\Revert\` içindeki dosyaları bekler. Test temizliği `finally` bloklarında çalışır — önermelerin (assertions) temizlikten önce çalıştığından emin olun.
 
 <h3>Optimizasyon uygularken UI donuyor</h3>
 
@@ -1437,7 +1437,7 @@ Optimizasyonun `Id` GUID'inin değişmediğini kontrol edin. Geri alma dosyalar�
 <h3>Uygulama çökme güvenliğini nasıl ele alır?</h3>
 
 - Geri alma dosyaları atomik yazma kullanır (`.tmp` + `File.Replace`).
-- Çökme günlükleri `%localappdata%\optimizerDuck\Crashes\crash_*.log` konumuna yazılır.
+- Çökme günlükleri `%localappdata%\OptimizingDuck\Crashes\crash_*.log` konumuna yazılır.
 - `WmiHelper.Initialize()` başlangıçta anormal sonlanma için WMI temizliği kaydeder.
 - `App.xaml.cs` 3 genel istisna işleyicisi kaydeder.
 
@@ -1453,11 +1453,11 @@ Birleştirilmiş PR'ları olan katkıda bulunanlar sürüm notlarında listeleni
 
 <h2 id="license">Lisans</h2>
 
-optimizerDuck'a katkıda bulunarak, katkılarınızın projenin [GPL v3 Lisansı](../../LICENSE) altında lisanslanacağını kabul etmiş olursunuz.
+OptimizingDuck'a katkıda bulunarak, katkılarınızın projenin [GPL v3 Lisansı](../../LICENSE) altında lisanslanacağını kabul etmiş olursunuz.
 
 ---
 
-<p><i>optimizerDuck'ı daha iyi hale getirdiğiniz için teşekkürler.</i></p>
+<p><i>OptimizingDuck'ı daha iyi hale getirdiğiniz için teşekkürler.</i></p>
 
 [![Contributors](https://contrib.rocks/image?repo=itsfatduck/optimizerDuck)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 

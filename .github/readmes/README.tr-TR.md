@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck, performans, gizlilik ve sadeliğe odaklanan ücretsiz, açık kaynaklı bir Windows optimizasyon aracıdır.**
+**OptimizingDuck, performans, gizlilik ve sadeliğe odaklanan ücretsiz, açık kaynaklı bir Windows optimizasyon aracıdır.**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ Yıldız Geçmişi</summary>
 
-optimizerDuck bilgisayarınızı iyileştirmeye yardımcı olduysa, depoyu ⭐ yıldızlamayı ve başkalarıyla paylaşmayı düşünün.
+OptimizingDuck bilgisayarınızı iyileştirmeye yardımcı olduysa, depoyu ⭐ yıldızlamayı ve başkalarıyla paylaşmayı düşünün.
 Her yıldız gelecekteki geliştirmelere motivasyon katıyor.
 
 <p align="center">
@@ -63,13 +63,13 @@ Her yıldız gelecekteki geliştirmelere motivasyon katıyor.
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) tek resmi web sitesidir. Diğer tüm alan adları sahtedir ve tarafımdan geliştirilmez veya sürdürülmez. optimizerDuck'ı yalnızca bu siteden veya resmi GitHub deposundan [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) indirin.
+> [optimizingduck.app](https://optimizerduck.app/) tek resmi web sitesidir. Diğer tüm alan adları sahtedir ve tarafımdan geliştirilmez veya sürdürülmez. OptimizingDuck'ı yalnızca bu siteden veya resmi GitHub deposundan [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck) indirin.
 
 ## Hızlı Başlangıç
 
 1. **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)** sayfasından indirin
 
-   **Ayarlar > Sistem > Hakkında > Sistem türü** bölümüne bakın. **Assets** altında x64 işlemcide 64 bit Windows kullanıyorsanız (çoğu Intel ve AMD bilgisayar) `optimizerDuck-Windows-x64-…exe`, Snapdragon gibi bir ARM işlemcide 64 bit Windows kullanıyorsanız `optimizerDuck-Windows-arm64-…exe` dosyasını indirin.
+   **Ayarlar > Sistem > Hakkında > Sistem türü** bölümüne bakın. **Assets** altında x64 işlemcide 64 bit Windows kullanıyorsanız (çoğu Intel ve AMD bilgisayar) `OptimizingDuck-Windows-x64-…exe`, Snapdragon gibi bir ARM işlemcide 64 bit Windows kullanıyorsanız `OptimizingDuck-Windows-arm64-…exe` dosyasını indirin.
 
 2. `.exe` dosyasını doğrudan çalıştırın, kurulum gerekmez
 3. İstediğiniz optimizasyonları seçin, uygulayın ve hazır olduğunuzda bilgisayarınızı yeniden başlatın
@@ -105,13 +105,13 @@ Her yıldız gelecekteki geliştirmelere motivasyon katıyor.
 
 ---
 
-## optimizerDuck Ne Yapar & Neden Önemlidir?
+## OptimizingDuck Ne Yapar & Neden Önemlidir?
 
 Windows kutudan çıktığı gibi gayet iyi çalışır. Ancak yeni bir kurulum, siz hiç kullanmasanız bile çalışmaya devam eden arka plan servisleri, telemetri, önceden yüklenmiş uygulamalar ve zamanlanmış görevleri de beraberinde getirir. Bunlar arka planda CPU, RAM, disk ve ağ gibi sistem kaynaklarını tüketir.
 
 Aynı zamanda, performansı artırabilecek, gecikmeyi azaltabilecek veya daha akıcı bir deneyim sağlayabilecek birçok ayar varsayılan olarak etkin değildir.
 
-optimizerDuck her şeyi tek bir yerde toplar. Kayıt Defteri, Grup İlkesi veya PowerShell ile uğraşmadan Windows'u optimize etmenize, gereksiz bileşenleri kaldırmanıza, sistem ayarlarını özelleştirmenize ve yaygın Windows özelliklerini yönetmenize yardımcı olur.
+OptimizingDuck her şeyi tek bir yerde toplar. Kayıt Defteri, Grup İlkesi veya PowerShell ile uğraşmadan Windows'u optimize etmenize, gereksiz bileşenleri kaldırmanıza, sistem ayarlarını özelleştirmenize ve yaygın Windows özelliklerini yönetmenize yardımcı olur.
 
 Ayrıca, neyin çalıştığını görmenize, ihtiyacınız olmayanı kaldırmanıza ve gerektiğinde değişiklikleri geri yüklemenize olanak tanıyan yerleşik yönetim araçları içerir.
 
@@ -169,7 +169,7 @@ Windows'u optimize etmek, PC'nizin oyun, programlama, içerik oluşturma veya g�
 
 FPS'nizi sihirli bir şekilde ikiye katlamaz, ancak arka plan etkinliğini azaltabilir, sistem gecikmesini düşürebilir, yanıt verme hızını iyileştirebilir ve donanımınızın daha tutarlı çalışmasına yardımcı olabilir.
 
-Bu aynı zamanda birçok kişinin daha iyi performans ve daha düşük sistem yükü için Linux'u önermesinin nedenlerinden biridir. Yazılım uyumluluğu ve tanıdık deneyimi için Windows'ta kalmayı tercih ediyorsanız, optimizerDuck işletim sistemini değiştirmeden mümkün olan en iyi deneyimi elde etmenize yardımcı olur.
+Bu aynı zamanda birçok kişinin daha iyi performans ve daha düşük sistem yükü için Linux'u önermesinin nedenlerinden biridir. Yazılım uyumluluğu ve tanıdık deneyimi için Windows'ta kalmayı tercih ediyorsanız, OptimizingDuck işletim sistemini değiştirmeden mümkün olan en iyi deneyimi elde etmenize yardımcı olur.
 
 ### Windows'u ne zaman optimize etmeliyim?
 
@@ -183,8 +183,8 @@ Bu sırayı öneriyoruz:
 4. Tüm **isteğe bağlı güncellemeleri** yükleyin.
 5. **Microsoft Store**'u açın ve tüm yerleşik uygulamaları güncelleyin.
 6. Normalde kullandığınız yazılımları ve oyunları yükleyin.
-7. Tercih ettiğiniz optimizerDuck optimizasyonlarını uygulayın.
-8. optimizerDuck'ın yerleşik araçlarını kullanarak gereksiz uygulamaları kaldırın, Windows'u temizleyin ve başlangıç programlarını yönetin.
+7. Tercih ettiğiniz OptimizingDuck optimizasyonlarını uygulayın.
+8. OptimizingDuck'ın yerleşik araçlarını kullanarak gereksiz uygulamaları kaldırın, Windows'u temizleyin ve başlangıç programlarını yönetin.
 
 Bu sırayı takip etmek, sonraki Windows veya sürücü güncellemelerinin optimizasyonlarınızı üzerine yazmasını önlemeye yardımcı olur.
 
@@ -192,13 +192,13 @@ Bu sırayı takip etmek, sonraki Windows veya sürücü güncellemelerinin optim
 > Birçok ileri düzey kullanıcı, kurulumu tamamladıktan sonra Windows otomatik güncellemelerini geçici olarak devre dışı bırakmayı seçer. Büyük Windows güncellemeleri varsayılan ayarları geri yükleyebilir, belirli bileşenleri yeniden yükleyebilir veya bazı optimizasyonları geri alabilir. Bunu yaparsanız, önemli güvenlik güncellemelerini yüklemek için Windows Update'i periyodik olarak yeniden etkinleştirmeyi ve ardından tekrar devre dışı bırakmayı unutmayın.
 
 > [!NOTE]
-> optimizerDuck tarafından sağlanan her optimizasyon manuel olarak da gerçekleştirilebilir. optimizerDuck'ın amacı, Windows optimizasyonunu daha kolay, daha güvenli ve daha kullanışlı hale getirmektir.
+> OptimizingDuck tarafından sağlanan her optimizasyon manuel olarak da gerçekleştirilebilir. OptimizingDuck'ın amacı, Windows optimizasyonunu daha kolay, daha güvenli ve daha kullanışlı hale getirmektir.
 
 ---
 
 ## Güvenlik
 
-Sistem ayarlarını değiştirmek risk taşır. optimizerDuck, geri alınabilirlik ve kullanıcı denetimi üzerine inşa edilmiştir.
+Sistem ayarlarını değiştirmek risk taşır. OptimizingDuck, geri alınabilirlik ve kullanıcı denetimi üzerine inşa edilmiştir.
 
 Veri uygulamalarımızla ilgili ayrıntılar için [Gizlilik Politikası'na](../../PRIVACY.md) bakın.
 
@@ -214,19 +214,19 @@ Veri uygulamalarımızla ilgili ayrıntılar için [Gizlilik Politikası'na](../
 > [!TIP]
 > Daha fazla soru ve cevap için [Web Sitesi SSS](https://optimizerduck.app/docs/faq/general) sayfasını ziyaret edin.
 
-### optimizerDuck kullanmak güvenli mi?
+### OptimizingDuck kullanmak güvenli mi?
 
-Evet. optimizerDuck tamamen **açık kaynaklıdır** (GPL v3); yani herkes kaynak kodu inceleyebilir, denetleyebilir veya kendisi derleyebilir. Her sürüm, genel kaynaktan **GitHub Actions** tarafından otomatik olarak derlenir; gizli değişiklik yok, derleme sonrasında enjekte edilmiş imzasız ikili yok. Tercih ederseniz, depoyu klonlayıp tek bir `dotnet build` komutuyla `.exe` dosyasını kendiniz derleyebilirsiniz.
+Evet. OptimizingDuck tamamen **açık kaynaklıdır** (GPL v3); yani herkes kaynak kodu inceleyebilir, denetleyebilir veya kendisi derleyebilir. Her sürüm, genel kaynaktan **GitHub Actions** tarafından otomatik olarak derlenir; gizli değişiklik yok, derleme sonrasında enjekte edilmiş imzasız ikili yok. Tercih ederseniz, depoyu klonlayıp tek bir `dotnet build` komutuyla `.exe` dosyasını kendiniz derleyebilirsiniz.
 
 Uygulama herhangi bir telemetri, kullanım verisi veya kişisel bilgi **toplamaz**. Bkz. [Gizlilik Politikası](../../PRIVACY.md).
 
-### optimizerDuck gerçekten performansı artırıyor, gecikmeyi azaltıyor veya ağımı hızlandırıyor mu?
+### OptimizingDuck gerçekten performansı artırıyor, gecikmeyi azaltıyor veya ağımı hızlandırıyor mu?
 
 Etki donanıma, Windows sürümüne ve iş yüküne bağlıdır. Her optimizasyonun hedefi ve kaynakları ayrıntılarında yer alır.
 
 ### Windows SmartScreen / Defender neden indirmeyi işaretliyor?
 
-optimizerDuck kod imzalı değildir çünkü kod imzalama sertifikaları açık kaynak projeler için pahalıdır. Windows, internetten indirilen imzasız bir yürütülebilir dosyayla karşılaştığında SmartScreen varsayılan olarak bir uyarı gösterir. Bu normaldir ve dosyanın güvensiz olduğu anlamına **gelmez**.
+OptimizingDuck kod imzalı değildir çünkü kod imzalama sertifikaları açık kaynak projeler için pahalıdır. Windows, internetten indirilen imzasız bir yürütülebilir dosyayla karşılaştığında SmartScreen varsayılan olarak bir uyarı gösterir. Bu normaldir ve dosyanın güvensiz olduğu anlamına **gelmez**.
 
 Devam etmek için **"Daha fazla bilgi" > "Yine de çalıştır"** seçeneğine tıklayın. Hâlâ endişeleniyorsanız:
 
@@ -239,13 +239,13 @@ Yedek varsa kaydedilen değişiklikleri geri yüklemeyi denemek için Geri Al’
 
 ### Bu Windows 10 ve Windows 11'de çalışıyor mu?
 
-Evet. optimizerDuck, **Windows 10/11 (x64 ve ARM64)** destekler.
+Evet. OptimizingDuck, **Windows 10/11 (x64 ve ARM64)** destekler.
 
 ### Yönetici haklarına ihtiyacım var mı?
 
-Evet. optimizerDuck sistem ayarlarını ve Windows kayıt defterini değiştirir, bu nedenle çalışmak için yönetici ayrıcalıkları gerektirir.
+Evet. OptimizingDuck sistem ayarlarını ve Windows kayıt defterini değiştirir, bu nedenle çalışmak için yönetici ayrıcalıkları gerektirir.
 
-### optimizerDuck verilerimi topluyor mu?
+### OptimizingDuck verilerimi topluyor mu?
 
 Hayır. Uygulama sıfır telemetri, analitik veya telefon-ev işlevselliği içerir. Tamamen çevrimdışı çalışır ve hiçbir yere veri göndermez.
 
@@ -262,7 +262,7 @@ Varsayılan olmayan güç planlarının tetiklediği bilinen bir Görev Yönetic
 
 ### Uygulama başlatılamıyor veya açılırken çöküyor
 
-**Yönetici** olarak çalıştırdığınızdan emin olun. optimizerDuck yükseltilmiş ayrıcalıklar gerektirir. Hala çöküyorsa, [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) sayfasından en son sürümü indirin; eski bir yapı Windows sürümünüzle uyumsuz olabilir.
+**Yönetici** olarak çalıştırdığınızdan emin olun. OptimizingDuck yükseltilmiş ayrıcalıklar gerektirir. Hala çöküyorsa, [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) sayfasından en son sürümü indirin; eski bir yapı Windows sürümünüzle uyumsuz olabilir.
 
 ### Değişiklikler uygulandıktan sonra etkili olmuyor
 
@@ -270,7 +270,7 @@ Bazı optimizasyonların tam olarak uygulanması için **sistemi yeniden başlat
 
 ### Geri alma dosyası eksik veya bozuk
 
-Geri alma dosyaları `%LocalAppData%\optimizerDuck\Revert\` konumunda saklanır. Bir dosya yanlışlıkla silinir veya bozulursa, dosyayı yedekten geri yükleyebilir veya önceden bir **Sistem Geri Yükleme Noktası** oluşturarak yedek alabilirsiniz.
+Geri alma dosyaları `%LocalAppData%\OptimizingDuck\Revert\` konumunda saklanır. Bir dosya yanlışlıkla silinir veya bozulursa, dosyayı yedekten geri yükleyebilir veya önceden bir **Sistem Geri Yükleme Noktası** oluşturarak yedek alabilirsiniz.
 
 ### Windows Update ayarlarımı sıfırlıyor
 
@@ -315,7 +315,7 @@ Hata raporları, yeni optimizasyonlar, belge iyileştirmeleri ve çeviriler memn
 >
 > <a href="https://discord.gg/tDUBDCYw9Q"><img src="https://discord.com/api/guilds/1091675679994675240/widget.png?style=banner2" alt="Discord Banner 2"/></a>
 
-optimizerDuck bilgisayarınıza yardımcı olduysa:
+OptimizingDuck bilgisayarınıza yardımcı olduysa:
 
 - ⭐ Depoyu yıldızlayın
 - 💬 Destek için Discord'a katılın
@@ -335,14 +335,14 @@ Hata raporları, özellik önerileri, çeviriler ve deneyiminizi paylaşmak proj
 
 ## Sorumluluk Reddi
 
-optimizerDuck **"olduğu gibi"** sunulur, herhangi bir garanti olmaksızın.
+OptimizingDuck **"olduğu gibi"** sunulur, herhangi bir garanti olmaksızın.
 
 Bu aracı kullanarak, yazarların sistem kararsızlığından, veri kaybından veya üçüncü taraf yazılımlar ya da kullanıcı değişikliklerinden kaynaklanan sorunlardan sorumlu olmadığını kabul edersiniz.
 
 Değişiklik uygulamadan önce her zaman bir **geri yükleme noktası** oluşturun.
 
 > [!NOTE]
-> optimizerDuck sistem ayarlarını ve Windows kayıt defterini değiştirir. Riski size aittir. Değişiklik yapmadan önce önemli verilerinizi yedeklemenizi ve bir geri yükleme noktası oluşturmanızı öneririz.
+> OptimizingDuck sistem ayarlarını ve Windows kayıt defterini değiştirir. Riski size aittir. Değişiklik yapmadan önce önemli verilerinizi yedeklemenizi ve bir geri yükleme noktası oluşturmanızı öneririz.
 >
 > Daha fazla bilgi için [Kullanım Koşulları](../../TERMS.md), [Gizlilik Politikası](../../PRIVACY.md) ve [Sorumluluk Reddi](../../DISCLAIMER.md) belgelerine bakın.
 
@@ -366,6 +366,6 @@ Değişiklik uygulamadan önce her zaman bir **geri yükleme noktası** oluştur
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[Başa dön](#optimizerduck)
+[Başa dön](#optimizingduck)
 
 </div>

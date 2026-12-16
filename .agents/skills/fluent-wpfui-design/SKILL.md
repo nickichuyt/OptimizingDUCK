@@ -2,12 +2,12 @@
 name: fluent-wpfui-design
 description: >-
   Guides designing, building, reviewing, and refactoring Windows 11 Fluent 2 UI
-  in WPF and WPF-UI 4.3.0 for optimizerDuck. Use when creating or improving XAML
+  in WPF and WPF-UI 4.3.0 for OptimizingDuck. Use when creating or improving XAML
   pages, ContentDialogs, custom controls, cards, spacing, typography, Dark/Light
   theming, or animations, and when eliminating AI-slop UI clutter.
 ---
 
-# Fluent 2 and WPF-UI 4.3 design system for optimizerDuck
+# Fluent 2 and WPF-UI 4.3 design system for OptimizingDuck
 
 Design native Windows 11 power-user interfaces using one coherent system: aligned layout rails, `90–95%` neutral surfaces, disciplined control anatomy, plain copy, and verified WPF-UI 4.3.0 APIs. Audit every view against the targets and Pre-Ship Design Gate below instead of copying legacy XAML patterns uncritically.
 
@@ -28,7 +28,7 @@ Design native Windows 11 power-user interfaces using one coherent system: aligne
 
 - **Spacing and dividers first.** Group items with whitespace, two-column aligned grids, and `1px` `DividerStrokeColorDefaultBrush` lines before adding bordered containers.
 - **Concentric corner radii.** Use `CornerRadiusMedium` (`8`) for outer cards, `CornerRadiusSmall` (`4`) for inner pills/buttons/toolbars, and radius `16` with `8–10px` padding for hero icon tiles.
-- **Restrained accent use.** Reserve `optimizerDuck`'s yellow accent (`AccentFillColorDefaultBrush`, `AccentTextFillColorPrimaryBrush`, `AccentYellowBrush`) for the single primary action per region, active nav indicators, active toggles, hyperlinks, and one focal hero icon.
+- **Restrained accent use.** Reserve `OptimizingDuck`'s yellow accent (`AccentFillColorDefaultBrush`, `AccentTextFillColorPrimaryBrush`, `AccentYellowBrush`) for the single primary action per region, active nav indicators, active toggles, hyperlinks, and one focal hero icon.
 
 ## Anti-AI-slop budgets
 
@@ -69,13 +69,13 @@ Read full XAML blueprints in [layout-and-composition.md](./references/layout-and
    ```powershell
    .\.agents\skills\fluent-wpfui-design\scripts\inspect_wpfui.ps1 -Symbol "^App" -Control "^Card" -Brush "Divider|Card"
    ```
-   Follow repo contracts in [optimizerduck-ui-conventions.md](./references/optimizerduck-ui-conventions.md) (`Freeze()` C# brushes; reuse `Converters.xaml` and `UI/Controls/`).
-4. **Build & Responsive Verification.** Build `optimizerDuck.slnx` in Release with zero warnings (`dotnet build optimizerDuck.slnx --configuration Release --no-restore`), check Dark/Light contrast in an STA helper without calling `new Application()`, and verify clean wrapping at `900px` and `1350px` widths.
+   Follow repo contracts in [optimizingduck-ui-conventions.md](./references/optimizingduck-ui-conventions.md) (`Freeze()` C# brushes; reuse `Converters.xaml` and `UI/Controls/`).
+4. **Build & Responsive Verification.** Build `OptimizingDuck.slnx` in Release with zero warnings (`dotnet build OptimizingDuck.slnx --configuration Release --no-restore`), check Dark/Light contrast in an STA helper without calling `new Application()`, and verify clean wrapping at `900px` and `1350px` widths.
 
 ## References and tools
 
 - [Layout, color, and control composition blueprint](./references/layout-and-composition.md)
 - [WPF-UI 4.3.0 API guide and verified brushes](./references/wpfui-4.3-api-guide.md)
 - [Anti-AI-slop rules and Before/After patterns](./references/anti-slop-and-patterns.md)
-- [optimizerDuck UI conventions and contracts](./references/optimizerduck-ui-conventions.md)
+- [OptimizingDuck UI conventions and contracts](./references/optimizingduck-ui-conventions.md)
 - [WPF-UI assembly inspector script](./scripts/inspect_wpfui.ps1)

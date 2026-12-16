@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./.github/assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck" width="600"/>
+  <img src="./.github/assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck" width="600"/>
 </div>
 
 # Third-Party Software Notices
 
-**optimizerDuck** is built upon the shoulders of the amazing open-source community. To deliver the best experience, I rely on several third-party libraries and resources. Please note that while these components are integrated into the software, they remain the property of their respective owners and are governed by their own specific licenses.
+**OptimizingDuck** is built upon the shoulders of the amazing open-source community. To deliver the best experience, I rely on several third-party libraries and resources. Please note that while these components are integrated into the software, they remain the property of their respective owners and are governed by their own specific licenses.
 
 > [!TIP]
 > **Help me stay transparent!**

@@ -34,18 +34,18 @@ jobs:
           dotnet-version: 10.0.x
 
       - name: Restore
-        run: dotnet restore optimizerDuck.slnx
+        run: dotnet restore OptimizingDuck.slnx
 
       - name: Build
-        run: dotnet build optimizerDuck.slnx --configuration Release --no-restore
+        run: dotnet build OptimizingDuck.slnx --configuration Release --no-restore
 
       - name: Test
-        run: dotnet run --project optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build -- -longRunning 30
+        run: dotnet run --project OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build -- -longRunning 30
 
       - name: Publish Single
         run: |
-          dotnet publish optimizerDuck/optimizerDuck.csproj -c Release -r win-x64 --nologo /p:PublishProfile=Single
-          dotnet publish optimizerDuck/optimizerDuck.csproj -c Release -r win-arm64 --nologo /p:PublishProfile=Single
+          dotnet publish OptimizingDuck/OptimizingDuck.csproj -c Release -r win-x64 --nologo /p:PublishProfile=Single
+          dotnet publish OptimizingDuck/OptimizingDuck.csproj -c Release -r win-arm64 --nologo /p:PublishProfile=Single
         shell: pwsh
 
       - name: Resolve release tag
@@ -71,8 +71,8 @@ jobs:
       - name: Rename output files
         run: |
           $version = "${{ steps.get_version.outputs.version }}"
-          Move-Item -Path "optimizerDuck/bin/Release/Single/net10.0/publish/win-x64/optimizerDuck.exe" -Destination "optimizerDuck-Windows-x64-$version.exe"
-          Move-Item -Path "optimizerDuck/bin/Release/Single/net10.0/publish/win-arm64/optimizerDuck.exe" -Destination "optimizerDuck-Windows-arm64-$version.exe"
+          Move-Item -Path "OptimizingDuck/bin/Release/Single/net10.0/publish/win-x64/OptimizingDuck.exe" -Destination "OptimizingDuck-Windows-x64-$version.exe"
+          Move-Item -Path "OptimizingDuck/bin/Release/Single/net10.0/publish/win-arm64/OptimizingDuck.exe" -Destination "OptimizingDuck-Windows-arm64-$version.exe"
         shell: pwsh
 
       - name: Upload Release Asset
@@ -80,8 +80,8 @@ jobs:
         with:
           tag_name: ${{ steps.get_version.outputs.tag }}
           files: |
-            ./optimizerDuck-Windows-x64-${{ steps.get_version.outputs.version }}.exe
-            ./optimizerDuck-Windows-arm64-${{ steps.get_version.outputs.version }}.exe
+            ./OptimizingDuck-Windows-x64-${{ steps.get_version.outputs.version }}.exe
+            ./OptimizingDuck-Windows-arm64-${{ steps.get_version.outputs.version }}.exe
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
@@ -93,10 +93,10 @@ jobs:
         run: |
           $tag = "${{ steps.get_version.outputs.tag }}"
           $owner = "${{ github.repository_owner }}"
-          $repo = "optimizerDuck"
+          $repo = "OptimizingDuck"
           $targetAssets = @(
-            "optimizerDuck-Windows-x64-${{ steps.get_version.outputs.version }}.exe",
-            "optimizerDuck-Windows-arm64-${{ steps.get_version.outputs.version }}.exe"
+            "OptimizingDuck-Windows-x64-${{ steps.get_version.outputs.version }}.exe",
+            "OptimizingDuck-Windows-arm64-${{ steps.get_version.outputs.version }}.exe"
           )
 
           $maxRetries = 60
@@ -140,7 +140,7 @@ jobs:
             variables = @(
               @{ name = "Release Tag";    variable = "{release_tag}";   value = "${{ steps.get_version.outputs.tag }}" }
               @{ name = "Release Owner";  variable = "{release_owner}"; value = "${{ github.repository_owner }}" }
-              @{ name = "Release Repo";   variable = "{release_repo}";  value = "optimizerDuck" }
+              @{ name = "Release Repo";   variable = "{release_repo}";  value = "OptimizingDuck" }
             )
           } | ConvertTo-Json
 

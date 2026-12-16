@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck 是一款免费开源的 Windows 优化工具，主打性能提升、隐私保护与简洁易用。**
+**OptimizingDuck 是一款免费开源的 Windows 优化工具，主打性能提升、隐私保护与简洁易用。**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ 项目星标趋势</summary>
 
-如果 optimizerDuck 帮你优化了电脑，不妨给项目点个 ⭐ Star，并分享给更多人。
+如果 OptimizingDuck 帮你优化了电脑，不妨给项目点个 ⭐ Star，并分享给更多人。
 每一个星标都是持续更新优化的动力。
 
 <p align="center">
@@ -63,13 +63,13 @@
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) 是唯一的官方网站。其他域名均为仿冒，并非由我构建或维护。请仅从此网站或官方 GitHub 仓库 [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) 下载 optimizerDuck。
+> [optimizingduck.app](https://optimizerduck.app/) 是唯一的官方网站。其他域名均为仿冒，并非由我构建或维护。请仅从此网站或官方 GitHub 仓库 [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck) 下载 OptimizingDuck。
 
 ## 快速开始
 
 1. 前往 **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)** 下载
 
-   在 **设置 > 系统 > 关于 > 系统类型** 中查看。若使用 x64 处理器（大多数 Intel 和 AMD 电脑）及 64 位 Windows，在 **Assets** 中下载 `optimizerDuck-Windows-x64-…exe`。若使用骁龙等 ARM 处理器及 64 位 Windows，则下载 `optimizerDuck-Windows-arm64-…exe`。
+   在 **设置 > 系统 > 关于 > 系统类型** 中查看。若使用 x64 处理器（大多数 Intel 和 AMD 电脑）及 64 位 Windows，在 **Assets** 中下载 `OptimizingDuck-Windows-x64-…exe`。若使用骁龙等 ARM 处理器及 64 位 Windows，则下载 `OptimizingDuck-Windows-arm64-…exe`。
 
 2. 直接运行 `.exe` 程序，**无需安装**
 3. 挑选要应用的优化项目，应用后重启电脑
@@ -107,13 +107,13 @@
 
 ---
 
-## optimizerDuck 做什么 & 为什么重要
+## OptimizingDuck 做什么 & 为什么重要
 
 Windows 开箱即用，表现本就不错。但即便是全新安装的 Windows，也会附带后台服务、遥测、预装应用和计划任务，这些你也许从未用过的东西却在后台一直运行，持续消耗 CPU、内存、磁盘和网络资源。
 
 与此同时，很多可以提升性能、降低延迟、带来更流畅体验的设置，默认并没有开启。
 
-optimizerDuck 把这一切集于一身。它帮你优化 Windows、移除不必要的组件、自定义系统设置、管理常见的 Windows 功能，无需折腾注册表、组策略或 PowerShell。
+OptimizingDuck 把这一切集于一身。它帮你优化 Windows、移除不必要的组件、自定义系统设置、管理常见的 Windows 功能，无需折腾注册表、组策略或 PowerShell。
 
 它还内置了多种管理工具，让你清楚看到什么在运行、删除不需要的内容，并随时恢复更改。
 
@@ -171,7 +171,7 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 
 它不会奇迹般让你的 FPS 翻倍，但它可以减少后台活动、降低系统延迟、提高响应速度，让硬件发挥更稳定。
 
-这也是为什么很多人推荐 Linux 以获得更好的性能和更低的系统开销。如果你更习惯 Windows 的软件兼容性和熟悉的体验，optimizerDuck 能帮你获得最好的 Windows 体验，无需切换系统。
+这也是为什么很多人推荐 Linux 以获得更好的性能和更低的系统开销。如果你更习惯 Windows 的软件兼容性和熟悉的体验，OptimizingDuck 能帮你获得最好的 Windows 体验，无需切换系统。
 
 ### 什么时候该优化 Windows？
 
@@ -185,8 +185,8 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 4. 安装所有 **可选更新**。
 5. 打开 **Microsoft Store** 更新所有内置应用。
 6. 安装你常用的软件和游戏。
-7. 应用你喜欢的 optimizerDuck 优化项。
-8. 使用 optimizerDuck 内置工具删除不需要的 App、清理 Windows、管理启动项。
+7. 应用你喜欢的 OptimizingDuck 优化项。
+8. 使用 OptimizingDuck 内置工具删除不需要的 App、清理 Windows、管理启动项。
 
 按此顺序操作有助于避免后续 Windows 或驱动更新覆盖你的优化。
 
@@ -194,7 +194,7 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 > 许多高级用户会在完成设置后暂时禁用 Windows 自动更新。大版本 Windows 更新可能恢复默认设置、重新安装某些组件或撤销部分优化。如果你这样做，请记得定期重新启用 Windows Update 安装重要的安全更新，然后再禁用它。
 
 > [!NOTE]
-> optimizerDuck 提供的所有优化也都可以手动完成。optimizerDuck 的目标只是让 Windows 优化变得更简单、更安全、更便捷。
+> OptimizingDuck 提供的所有优化也都可以手动完成。OptimizingDuck 的目标只是让 Windows 优化变得更简单、更安全、更便捷。
 
 ---
 
@@ -216,19 +216,19 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 > [!TIP]
 > 前往[网站 FAQ](https://optimizerduck.app/docs/faq/general)查看更多问答。
 
-### optimizerDuck 用起来安全吗？
+### OptimizingDuck 用起来安全吗？
 
-安全的。optimizerDuck 完全**开源**（GPL v3），谁都可以检查、审计或自己编译源码。每个版本都由 **GitHub Actions** 从公开源码自动构建，没有隐藏修改，也不会在构建后塞入未签名的文件。不放心的话，你也可以自己 clone 仓库，一条 `dotnet build` 命令就搞定。
+安全的。OptimizingDuck 完全**开源**（GPL v3），谁都可以检查、审计或自己编译源码。每个版本都由 **GitHub Actions** 从公开源码自动构建，没有隐藏修改，也不会在构建后塞入未签名的文件。不放心的话，你也可以自己 clone 仓库，一条 `dotnet build` 命令就搞定。
 
 这个程序**不会**收集任何遥测、使用数据或个人隐私。详见[隐私政策](../../PRIVACY.md)。
 
-### optimizerDuck 真能提升性能、降低延迟或加速网络吗？
+### OptimizingDuck 真能提升性能、降低延迟或加速网络吗？
 
 实际效果取决于硬件、Windows 版本和工作负载。打开每项优化的详情可查看修改目标和参考来源。
 
 ### 为什么 Windows SmartScreen / Defender 会拦截下载？
 
-因为 optimizerDuck 没有买代码签名证书：那玩意儿对开源项目来说太贵了。Windows 从网上下载到没有签名的 exe，SmartScreen 默认就会弹警告。这很正常，并**不是**说文件有问题。
+因为 OptimizingDuck 没有买代码签名证书：那玩意儿对开源项目来说太贵了。Windows 从网上下载到没有签名的 exe，SmartScreen 默认就会弹警告。这很正常，并**不是**说文件有问题。
 
 要跳过的话，点 **"更多信息" > "仍要运行"**。如果还是不放心：
 
@@ -241,13 +241,13 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 
 ### 支持 Windows 10 和 Windows 11 吗？
 
-支持。optimizerDuck 兼容 **Windows 10/11 (x64 和 ARM64)**。
+支持。OptimizingDuck 兼容 **Windows 10/11 (x64 和 ARM64)**。
 
 ### 需要管理员权限吗？
 
 需要。因为它要改系统设置和 Windows 注册表，所以必须以管理员权限运行。
 
-### optimizerDuck 会收集我的数据吗？
+### OptimizingDuck 会收集我的数据吗？
 
 不会。这个程序没有任何遥测、分析或回传功能，完全离线运行，啥数据也不会发出去。
 
@@ -264,7 +264,7 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 
 ### 应用无法启动或启动时崩溃
 
-请确保以**管理员身份**运行。optimizerDuck 需要提升的权限才能运行。如果仍然崩溃，请从 [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) 下载最新版本；旧版本可能与您的 Windows 版本不兼容。
+请确保以**管理员身份**运行。OptimizingDuck 需要提升的权限才能运行。如果仍然崩溃，请从 [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) 下载最新版本；旧版本可能与您的 Windows 版本不兼容。
 
 ### 更改在应用后似乎没有生效
 
@@ -272,7 +272,7 @@ Windows 是为数亿台配置不同、任务不同、用户不同的 PC 设计�
 
 ### 还原文件丢失或损坏
 
-还原文件存储在 `%LocalAppData%\optimizerDuck\Revert\` 中。如果文件意外删除或损坏，您可以从备份中恢复，或提前创建**系统还原点**作为备用。
+还原文件存储在 `%LocalAppData%\OptimizingDuck\Revert\` 中。如果文件意外删除或损坏，您可以从备份中恢复，或提前创建**系统还原点**作为备用。
 
 ### Windows Update 重置了我的设置
 
@@ -300,7 +300,7 @@ Windows 功能更新偶尔会将某些注册表值和服务配置重置为默认
 
 **访问[官方文档](https://optimizerduck.app/docs/guides/getting-started)！**
 
-官方文档中包含分步教程、每项优化的详细说明，以及使用 optimizerDuck 的最佳实践。
+官方文档中包含分步教程、每项优化的详细说明，以及使用 OptimizingDuck 的最佳实践。
 
 ---
 
@@ -339,7 +339,7 @@ Windows 功能更新偶尔会将某些注册表值和服务配置重置为默认
 
 ## 免责声明
 
-optimizerDuck 按**现状原样**提供，不附带任何形式的保证。
+OptimizingDuck 按**现状原样**提供，不附带任何形式的保证。
 
 使用本工具即表示你同意：项目作者不对系统不稳定、数据丢失、第三方软件冲突或用户自行修改操作引发的任何问题承担责任。
 
@@ -371,6 +371,6 @@ optimizerDuck 按**现状原样**提供，不附带任何形式的保证。
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[回到顶部](#optimizerduck)
+[回到顶部](#optimizingduck)
 
 </div>

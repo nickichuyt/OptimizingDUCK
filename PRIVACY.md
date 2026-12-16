@@ -3,13 +3,13 @@
 **Last Updated:** April 5, 2026
 
 > [!TIP]
-> **TL;DR: optimizerDuck does not collect, track, or transmit your personal data. Everything runs locally on your machine.**
+> **TL;DR: OptimizingDuck does not collect, track, or transmit your personal data. Everything runs locally on your machine.**
 
 ---
 
 ## Our Commitment
 
-**optimizerDuck respects your privacy. Period.**
+**OptimizingDuck respects your privacy. Period.**
 
 We believe system optimization tools should improve your PC without compromising your data. This Privacy Policy explains what information is (and is not) handled by the Application.
 
@@ -17,7 +17,7 @@ We believe system optimization tools should improve your PC without compromising
 
 ## What We DON'T Collect
 
-Under normal operation, optimizerDuck does **not collect, store, or transmit** any of the following:
+Under normal operation, OptimizingDuck does **not collect, store, or transmit** any of the following:
 
 | Category                    | Status          |
 | --------------------------- | --------------- |
@@ -38,7 +38,7 @@ Under normal operation, optimizerDuck does **not collect, store, or transmit** a
 
 ## What Happens on Your Machine
 
-optimizerDuck runs **entirely locally** on your Windows system:
+OptimizingDuck runs **entirely locally** on your Windows system:
 
 - 🔧 Optimizations are applied directly to your local system (e.g., registry and settings)
 - 💾 Configuration data is stored locally on your device
@@ -49,7 +49,7 @@ optimizerDuck runs **entirely locally** on your Windows system:
 
 ## Open Source Transparency
 
-The source code of optimizerDuck is publicly available:
+The source code of OptimizingDuck is publicly available:
 
 - 🔍 Anyone can audit the code
 - 🔍 No hidden data collection mechanisms
@@ -68,7 +68,7 @@ The Application itself does not rely on third-party services. However, external 
 - 💬 **Discord**: Community interactions are subject to Discord's Privacy Policy
 - 🌐 **Website**: Visiting the project website is subject to that site's policies
 
-These services are independent and not controlled by optimizerDuck.
+These services are independent and not controlled by OptimizingDuck.
 
 ---
 

@@ -14,7 +14,7 @@ Use the helper scripts — they return structured data in <10 lines, saving hund
 Use `(filename:line)` annotations from helpers to `read` only the relevant lines:
 
 ```
-# resx_audit shows: [-] AppTitle  (default:L42 #3)  = 'OptimizerDuck'
+# resx_audit shows: [-] AppTitle  (default:L42 #3)  = 'OptimizingDuck'
 read Translations.vi-VN.resx offset=42 limit=5
 ```
 
@@ -80,7 +80,7 @@ resx manager — audit
     missing=15 | untranslated=5
 
     missing (15):
-      [-] AppTitle  (default:L42 #3)  = 'OptimizerDuck'
+      [-] AppTitle  (default:L42 #3)  = 'OptimizingDuck'
       [-] ButtonCancel  (default:L55 #12)  = 'Cancel'
 
     untranslated (5):
@@ -204,7 +204,7 @@ python <skill>\helpers\resx_sync.py Resources\Languages --locale vi-VN --fill-so
 **Usage**:
 ```powershell
 # Single key to all locales
-python <skill>\helpers\resx_write.py Resources\Languages --key AppTitle --value "OptimizerDuck" --locale all
+python <skill>\helpers\resx_write.py Resources\Languages --key AppTitle --value "OptimizingDuck" --locale all
 
 # Single key to specific locale
 python <skill>\helpers\resx_write.py Resources\Languages --key Button.Close --value "Đóng" --locale vi-VN

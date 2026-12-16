@@ -76,10 +76,10 @@ def main() -> None:
         epilog="""
 Examples:
   # Write a single key to all locales
-  python resx_write.py lang --key AppTitle --value "OptimizerDuck" --locale vi
+  python resx_write.py lang --key AppTitle --value "OptimizingDuck" --locale vi
 
   # Write multiple keys from stdin (KEY=VALUE format)
-  echo "AppTitle=OptimizerDuck\nButtonSave=Lưu" | python resx_write.py lang --stdin --locale vi
+  echo "AppTitle=OptimizingDuck\nButtonSave=Lưu" | python resx_write.py lang --stdin --locale vi
 
   # Write from a file
   python resx_write.py lang --file translations.txt --locale vi

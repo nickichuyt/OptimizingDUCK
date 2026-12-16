@@ -1,12 +1,12 @@
 ﻿<div align="center">
 
-<a href="https://optimizerduck.app/"><img src="../assets/optimizerDuck.png" alt="optimizerDuck バナー" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="../assets/OptimizingDuck.png" alt="OptimizingDuck バナー" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck は、パフォーマンス、プライバシー、シンプルさに焦点を当てた、無料のオープンソース Windows 最適化ツールです。**
+**OptimizingDuck は、パフォーマンス、プライバシー、シンプルさに焦点を当てた、無料のオープンソース Windows 最適化ツールです。**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ スター履歴</summary>
 
-optimizerDuck が PC の改善に役立ったなら、リポジトリに ⭐ を付け、他の人と共有してください。
+OptimizingDuck が PC の改善に役立ったなら、リポジトリに ⭐ を付け、他の人と共有してください。
 スターが今後の改善の励みになります。
 
 <p align="center">
@@ -63,13 +63,13 @@ optimizerDuck が PC の改善に役立ったなら、リポジトリに ⭐ を
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) が唯一の公式サイトです。それ以外のドメインはすべて偽物で、私が構築・運営しているものではありません。optimizerDuck はこのサイトまたは公式 GitHub リポジトリ [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck) からのみダウンロードしてください。
+> [optimizingduck.app](https://optimizerduck.app/) が唯一の公式サイトです。それ以外のドメインはすべて偽物で、私が構築・運営しているものではありません。OptimizingDuck はこのサイトまたは公式 GitHub リポジトリ [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck) からのみダウンロードしてください。
 
 ## クイックスタート
 
 1. **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)** からダウンロード
 
-   **設定 > システム > バージョン情報 > システムの種類**を確認します。**Assets** では、x64 プロセッサ（多くの Intel・AMD 搭載 PC）で 64 ビット版 Windows を使っている場合は `optimizerDuck-Windows-x64-…exe`、Snapdragon などの ARM プロセッサで 64 ビット版 Windows を使っている場合は `optimizerDuck-Windows-arm64-…exe` を選びます。
+   **設定 > システム > バージョン情報 > システムの種類**を確認します。**Assets** では、x64 プロセッサ（多くの Intel・AMD 搭載 PC）で 64 ビット版 Windows を使っている場合は `OptimizingDuck-Windows-x64-…exe`、Snapdragon などの ARM プロセッサで 64 ビット版 Windows を使っている場合は `OptimizingDuck-Windows-arm64-…exe` を選びます。
 
 2. `.exe` ファイルを直接実行（インストール不要）
 3. 適用したい最適化を選択し、準備ができたら PC を再起動
@@ -105,13 +105,13 @@ optimizerDuck が PC の改善に役立ったなら、リポジトリに ⭐ を
 
 ---
 
-## optimizerDuck の機能 & なぜ重要なのか
+## OptimizingDuck の機能 & なぜ重要なのか
 
 Windows はそのままでも十分に動作します。しかし、クリーンインストールしても、バックグラウンドサービス、テレメトリ、プリインストールアプリ、スケジュールタスクが含まれており、使っていなくても実行され続けます。これらはバックグラウンドで CPU、RAM、ディスク、ネットワークなどのシステムリソースを消費します。
 
 同時に、パフォーマンスを向上させたり、レイテンシを減らしたり、よりスムーズな体験を提供したりできる多くの設定が、デフォルトでは有効になっていません。
 
-optimizerDuck はすべてをひとつにまとめます。レジストリ、グループポリシー、PowerShell を調べる必要なく、Windows の最適化、不要なコンポーネントの削除、システム設定のカスタマイズ、一般的な Windows 機能の管理を支援します。
+OptimizingDuck はすべてをひとつにまとめます。レジストリ、グループポリシー、PowerShell を調べる必要なく、Windows の最適化、不要なコンポーネントの削除、システム設定のカスタマイズ、一般的な Windows 機能の管理を支援します。
 
 また、内蔵の管理ツールを使用して、何が実行されているかを確認し、不要なものを削除し、必要なときにいつでも変更を復元できます。
 
@@ -168,7 +168,7 @@ Windows の最適化とは、単に不必要なオーバーヘッドを減らし
 
 魔法のように FPS が倍になるわけではありませんが、バックグラウンドアクティビティを減らし、システムレイテンシを低減し、応答性を向上させ、ハードウェアをより安定して動作させることができます。
 
-これが、より良いパフォーマンスと低いシステムオーバーヘッドのために Linux を推奨する人が多い理由のひとつでもあります。ソフトウェアの互換性と使い慣れた環境のために Windows を使い続けたいなら、optimizerDuck が OS を切り替えることなく最高の体験を得るのに役立ちます。
+これが、より良いパフォーマンスと低いシステムオーバーヘッドのために Linux を推奨する人が多い理由のひとつでもあります。ソフトウェアの互換性と使い慣れた環境のために Windows を使い続けたいなら、OptimizingDuck が OS を切り替えることなく最高の体験を得るのに役立ちます。
 
 ### Windows はいつ最適化すべきですか？
 
@@ -182,8 +182,8 @@ Windows の最適化とは、単に不必要なオーバーヘッドを減らし
 4. すべての **オプションアップデート** をインストールします。
 5. **Microsoft Store** を開き、すべての内蔵アプリケーションを更新します。
 6. 普段使うソフトウェアとゲームをインストールします。
-7. 希望する optimizerDuck の最適化を適用します。
-8. optimizerDuck の内蔵ツールを使用して、不要なアプリを削除し、Windows をクリーンアップし、スタートアッププログラムを管理します。
+7. 希望する OptimizingDuck の最適化を適用します。
+8. OptimizingDuck の内蔵ツールを使用して、不要なアプリを削除し、Windows をクリーンアップし、スタートアッププログラムを管理します。
 
 この順序に従うことで、後続の Windows やドライバのアップデートが最適化を上書きするのを防げます。
 
@@ -191,13 +191,13 @@ Windows の最適化とは、単に不必要なオーバーヘッドを減らし
 > 多くの上級ユーザーは、セットアップ完了後に Windows の自動更新を一時的に無効にします。大規模な Windows アップデートはデフォルト設定を復元したり、一部のコンポーネントを再インストールしたり、一部の最適化を元に戻したりする可能性があります。これを行う場合は、重要なセキュリティアップデートをインストールするために定期的に Windows Update を再度有効にしてから、再び無効にすることを忘れないでください。
 
 > [!NOTE]
-> optimizerDuck が提供するすべての最適化は手動でも実行できます。optimizerDuck の目標は、Windows の最適化をより簡単に、より安全に、より便利にすることです。
+> OptimizingDuck が提供するすべての最適化は手動でも実行できます。OptimizingDuck の目標は、Windows の最適化をより簡単に、より安全に、より便利にすることです。
 
 ---
 
 ## 安全性
 
-システム設定の変更にはリスクが伴います。optimizerDuck は、元に戻しやすさとユーザーコントロールを基本に設計されています。
+システム設定の変更にはリスクが伴います。OptimizingDuck は、元に戻しやすさとユーザーコントロールを基本に設計されています。
 
 詳細なデータプラクティスについては、[プライバシーポリシー](../../PRIVACY.md) をご覧ください。
 
@@ -213,19 +213,19 @@ Windows の最適化とは、単に不必要なオーバーヘッドを減らし
 > [!TIP]
 > その他の質問と回答については、[ウェブサイトのFAQ](https://optimizerduck.app/docs/faq/general)をご覧ください。
 
-### optimizerDuck は安全ですか？
+### OptimizingDuck は安全ですか？
 
-はい。optimizerDuck は完全に**オープンソース**（GPL v3）であり、誰でもソースコードを検査、監査、ビルドできます。すべてのリリースは **GitHub Actions** が公開ソースから自動ビルドしており、隠された変更やビルド後に注入された未署名のバイナリはありません。ご希望であれば、リポジトリをクローンして、`dotnet build` 一発で自分で `.exe` をビルドすることもできます。
+はい。OptimizingDuck は完全に**オープンソース**（GPL v3）であり、誰でもソースコードを検査、監査、ビルドできます。すべてのリリースは **GitHub Actions** が公開ソースから自動ビルドしており、隠された変更やビルド後に注入された未署名のバイナリはありません。ご希望であれば、リポジトリをクローンして、`dotnet build` 一発で自分で `.exe` をビルドすることもできます。
 
 アプリはテレメトリ、使用データ、個人情報を一切収集**しません**。[プライバシーポリシー](../../PRIVACY.md) をご覧ください。
 
-### optimizerDuck は実際にパフォーマンスを向上させ、レイテンシを低減し、ネットワークを高速化しますか？
+### OptimizingDuck は実際にパフォーマンスを向上させ、レイテンシを低減し、ネットワークを高速化しますか？
 
 効果はハードウェア、Windows のビルド、用途によって異なります。各最適化の詳細で対象と参照元をご確認ください。
 
 ### Windows SmartScreen / Defender がダウンロードを警告するのはなぜですか？
 
-optimizerDuck はコード署名されていません。コード署名証明書はオープンソースプロジェクトにとって高額だからです。Windows がインターネットからダウンロードされた未署名の実行ファイルを検出すると、SmartScreen はデフォルトで警告を表示します。これは正常であり、ファイルが安全でないという意味では**ありません**。
+OptimizingDuck はコード署名されていません。コード署名証明書はオープンソースプロジェクトにとって高額だからです。Windows がインターネットからダウンロードされた未署名の実行ファイルを検出すると、SmartScreen はデフォルトで警告を表示します。これは正常であり、ファイルが安全でないという意味では**ありません**。
 
 回避するには、**「詳細情報」>「実行」** をクリックしてください。それでも心配な場合：
 
@@ -238,13 +238,13 @@ optimizerDuck はコード署名されていません。コード署名証明書
 
 ### Windows 10 と Windows 11 で動作しますか？
 
-はい。optimizerDuck は **Windows 10/11 (x64 & ARM64)** をサポートしています。
+はい。OptimizingDuck は **Windows 10/11 (x64 & ARM64)** をサポートしています。
 
 ### 管理者権限は必要ですか？
 
 はい。システム設定と Windows レジストリを変更するため、管理者権限での実行が必要です。
 
-### optimizerDuck は私のデータを収集しますか？
+### OptimizingDuck は私のデータを収集しますか？
 
 いいえ。アプリにはテレメトリ、分析、外部通信機能は一切含まれていません。完全にオフラインで動作し、データをどこにも送信しません。
 
@@ -261,7 +261,7 @@ optimizerDuck はコード署名されていません。コード署名証明書
 
 ### アプリが起動しない、または起動時にクラッシュする
 
-**管理者として実行**していることを確認してください。optimizerDuck は昇格された権限を必要とします。それでもクラッシュする場合は、[Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) から最新バージョンをダウンロードしてください。古いビルドがお使いの Windows バージョンと互換性がない可能性があります。
+**管理者として実行**していることを確認してください。OptimizingDuck は昇格された権限を必要とします。それでもクラッシュする場合は、[Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest) から最新バージョンをダウンロードしてください。古いビルドがお使いの Windows バージョンと互換性がない可能性があります。
 
 ### 変更を適用しても効果がないように見える
 
@@ -269,7 +269,7 @@ optimizerDuck はコード署名されていません。コード署名証明書
 
 ### 元に戻すファイルがない、または壊れている
 
-元に戻すファイルは %LocalAppData%\optimizerDuck\Revert\ に保存されています。ファイルが誤って削除されたり破損した場合は、バックアップから復元するか、事前に**システムの復元ポイント**を作成しておいてください。
+元に戻すファイルは %LocalAppData%\OptimizingDuck\Revert\ に保存されています。ファイルが誤って削除されたり破損した場合は、バックアップから復元するか、事前に**システムの復元ポイント**を作成しておいてください。
 
 ### Windows Update で設定がリセットされる
 
@@ -313,7 +313,7 @@ GitHub で [issue](https://github.com/itsfatduck/optimizerDuck/issues) を開き
 >
 > <a href="https://discord.gg/tDUBDCYw9Q"><img src="https://discord.com/api/guilds/1091675679994675240/widget.png?style=banner2" alt="Discord Banner 2"/></a>
 
-optimizerDuck が PC の改善に役立ったなら：
+OptimizingDuck が PC の改善に役立ったなら：
 
 - ⭐ リポジトリにスターを付ける
 - 💬 Discord でサポートを得る
@@ -333,14 +333,14 @@ optimizerDuck が PC の改善に役立ったなら：
 
 ## 免責事項
 
-optimizerDuck は**「現状のまま」**提供され、いかなる種類の保証もありません。
+OptimizingDuck は**「現状のまま」**提供され、いかなる種類の保証もありません。
 
 本ツールを使用することにより、著者はシステムの不安定性、データ損失、サードパーティソフトウェアやユーザーの変更に起因する問題について責任を負わないことに同意するものとします。
 
 変更を適用する前に、必ず**復元ポイント**を作成してください。
 
 > [!NOTE]
-> optimizerDuck はシステム設定と Windows レジストリを変更します。自己責任で使用してください。重要なデータをバックアップし、変更を加える前に復元ポイントを作成することをお勧めします。
+> OptimizingDuck はシステム設定と Windows レジストリを変更します。自己責任で使用してください。重要なデータをバックアップし、変更を加える前に復元ポイントを作成することをお勧めします。
 >
 > 詳細については、[利用規約](../../TERMS.md)、[プライバシーポリシー](../../PRIVACY.md)、[免責条項](../../DISCLAIMER.md) をご覧ください。
 
@@ -364,6 +364,6 @@ optimizerDuck は**「現状のまま」**提供され、いかなる種類の�
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[トップに戻る](#optimizerduck)
+[トップに戻る](#optimizingduck)
 
 </div>

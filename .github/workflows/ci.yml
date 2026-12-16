@@ -22,14 +22,14 @@ jobs:
           dotnet-version: 10.0.x
           cache: true
           cache-dependency-path: |
-            optimizerDuck/optimizerDuck.csproj
-            optimizerDuck.Test/optimizerDuck.Test.csproj
+            OptimizingDuck/OptimizingDuck.csproj
+            OptimizingDuck.Test/OptimizingDuck.Test.csproj
 
       - name: Restore
-        run: dotnet restore optimizerDuck.slnx
+        run: dotnet restore OptimizingDuck.slnx
 
       - name: Build
-        run: dotnet build optimizerDuck.slnx --configuration Release --no-restore
+        run: dotnet build OptimizingDuck.slnx --configuration Release --no-restore
 
       - name: Test
-        run: dotnet run --project optimizerDuck.Test/optimizerDuck.Test.csproj --configuration Release --no-build -- -longRunning 30
+        run: dotnet run --project OptimizingDuck.Test/OptimizingDuck.Test.csproj --configuration Release --no-build -- -longRunning 30

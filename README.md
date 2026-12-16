@@ -1,12 +1,12 @@
 <div align="center">
 
-<a href="https://optimizerduck.app/"><img src="./.github/assets/optimizerDuck.png" alt="optimizerDuck Banner" title="optimizerDuck"/></a>
+<a href="https://optimizerduck.app/"><img src="./.github/assets/OptimizingDuck.png" alt="OptimizingDuck Banner" title="OptimizingDuck"/></a>
 
-# [optimizerDuck](https://optimizerduck.app/)
+# [OptimizingDuck](https://optimizerduck.app/)
 
-**optimizerDuck is a free, open-source Windows optimization tool focused on performance, privacy, and simplicity.**
+**OptimizingDuck is a free, open-source Windows optimization tool focused on performance, privacy, and simplicity.**
 
-<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FoptimizerDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
+<a href="https://trendshift.io/repositories/36187" target="_blank"><img src="https://trendshift.io/api/badge/repositories/36187" alt="itsfatduck%2FOptimizingDuck | Trendshift" style="width: 250px; height: 55px;" width="250" height="55"/></a>
 <br>
 [![Release](https://shieldcn.dev/github/release/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaTag&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases/latest)
 [![Downloads](https://shieldcn.dev/github/dt/itsfatduck/optimizerDuck.svg?variant=secondary&logo=ri:FaDownload&logoColor=ebc15e&size=xs&theme=stone&split=true)](https://github.com/itsfatduck/optimizerDuck/releases)
@@ -27,7 +27,7 @@
 <details>
 <summary>⭐ Star History</summary>
 
-If optimizerDuck helped improve your PC, consider giving the repo a ⭐ and sharing it with others.
+If OptimizingDuck helped improve your PC, consider giving the repo a ⭐ and sharing it with others.
 Every star helps motivate future improvements.
 
 <p align="center">
@@ -63,13 +63,13 @@ Every star helps motivate future improvements.
 ---
 
 > [!NOTE]
-> [optimizerduck.app](https://optimizerduck.app/) is the only official website. Any other domain is a fake and is not built or maintained by me. Download optimizerDuck only from this website or the official GitHub repository [itsfatduck/optimizerDuck](https://github.com/itsfatduck/optimizerDuck).
+> [optimizingduck.app](https://optimizerduck.app/) is the only official website. Any other domain is a fake and is not built or maintained by me. Download OptimizingDuck only from this website or the official GitHub repository [itsfatduck/OptimizingDuck](https://github.com/itsfatduck/optimizerDuck).
 
 ## Quick Start
 
 1. Download from **[GitHub Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest)**
 
-   Check **Settings > System > About > System type**. In **Assets**, choose the `optimizerDuck-Windows-x64-…exe` file for 64-bit Windows on an x64 processor (most Intel and AMD PCs), or `optimizerDuck-Windows-arm64-…exe` for 64-bit Windows on an ARM processor such as Snapdragon.
+   Check **Settings > System > About > System type**. In **Assets**, choose the `OptimizingDuck-Windows-x64-…exe` file for 64-bit Windows on an x64 processor (most Intel and AMD PCs), or `OptimizingDuck-Windows-arm64-…exe` for 64-bit Windows on an ARM processor such as Snapdragon.
 
 2. Run the `.exe` directly, no installation required
 3. Choose the optimizations you want, apply them, and restart your PC when you're ready
@@ -105,13 +105,13 @@ Every star helps motivate future improvements.
 
 ---
 
-## What optimizerDuck Does & Why It Matters
+## What OptimizingDuck Does & Why It Matters
 
 Windows works great out of the box. However, a fresh installation also includes background services, telemetry, pre-installed apps, and scheduled tasks that continue running even if you never use them. These consume system resources such as CPU, RAM, disk, and network in the background.
 
 At the same time, many settings that can improve performance, reduce latency, or provide a smoother experience are not enabled by default.
 
-optimizerDuck brings everything together in one place. It helps you optimize Windows, remove unnecessary components, customize system settings, and manage common Windows features without digging through the Registry, Group Policy, or PowerShell.
+OptimizingDuck brings everything together in one place. It helps you optimize Windows, remove unnecessary components, customize system settings, and manage common Windows features without digging through the Registry, Group Policy, or PowerShell.
 
 It also includes built-in management tools, for reviewing startup entries and scheduled tasks, removing selected apps, and cleaning selected files.
 
@@ -169,7 +169,7 @@ Optimizing Windows is simply about reducing unnecessary overhead so your PC can 
 
 Changing a setting can reduce the background activity it controls. Any impact on FPS, latency, or responsiveness depends on your system and workload.
 
-This is also one reason why many people recommend Linux for better performance and lower system overhead. If you prefer staying on Windows for its software compatibility and familiar experience, optimizerDuck helps you get the best possible experience without switching operating systems.
+This is also one reason why many people recommend Linux for better performance and lower system overhead. If you prefer staying on Windows for its software compatibility and familiar experience, OptimizingDuck helps you get the best possible experience without switching operating systems.
 
 ### When should I optimize Windows?
 
@@ -183,8 +183,8 @@ We recommend this order:
 4. Install all **Optional Updates**.
 5. Open the **Microsoft Store** and update all built-in applications.
 6. Install the software and games you normally use.
-7. Apply your preferred optimizerDuck optimizations.
-8. Use optimizerDuck's built-in tools to remove unnecessary apps, clean up Windows, and manage startup programs.
+7. Apply your preferred OptimizingDuck optimizations.
+8. Use OptimizingDuck's built-in tools to remove unnecessary apps, clean up Windows, and manage startup programs.
 
 Following this order helps avoid Windows or driver updates overwriting your optimizations later.
 
@@ -192,13 +192,13 @@ Following this order helps avoid Windows or driver updates overwriting your opti
 > Many advanced users choose to temporarily disable automatic Windows Updates after finishing their setup. Large Windows updates may restore default settings, reinstall certain components, or undo some optimizations. If you do this, remember to periodically enable Windows Update again to install important security updates before disabling it again.
 
 > [!NOTE]
-> Every optimization provided by optimizerDuck can also be performed manually. The goal of optimizerDuck is simply to make Windows optimization easier, safer, and more convenient.
+> Every optimization provided by OptimizingDuck can also be performed manually. The goal of OptimizingDuck is simply to make Windows optimization easier, safer, and more convenient.
 
 ---
 
 ## Safety
 
-Changing system settings carries risk. optimizerDuck is built around reversibility and user control.
+Changing system settings carries risk. OptimizingDuck is built around reversibility and user control.
 
 See the [Privacy Policy](./PRIVACY.md) for details on our data practices.
 
@@ -214,19 +214,19 @@ See the [Privacy Policy](./PRIVACY.md) for details on our data practices.
 > [!TIP]
 > Visit our [Website FAQ](https://optimizerduck.app/docs/faq/general) for more questions and answers.
 
-### Is optimizerDuck safe to use?
+### Is OptimizingDuck safe to use?
 
-Yes. optimizerDuck is fully **open-source** (GPL v3), meaning anyone can inspect, audit, or build the source code themselves. Every release is built automatically by **GitHub Actions** from the public source; no hidden modifications, no unsigned binaries injected after build. If you prefer, you can clone the repo and build the `.exe` yourself with a single `dotnet build`.
+Yes. OptimizingDuck is fully **open-source** (GPL v3), meaning anyone can inspect, audit, or build the source code themselves. Every release is built automatically by **GitHub Actions** from the public source; no hidden modifications, no unsigned binaries injected after build. If you prefer, you can clone the repo and build the `.exe` yourself with a single `dotnet build`.
 
 The app does **not** collect any telemetry, usage data, or personal information. See the [Privacy Policy](./PRIVACY.md).
 
-### Does optimizerDuck actually improve performance, reduce latency, or speed up my network?
+### Does OptimizingDuck actually improve performance, reduce latency, or speed up my network?
 
 The effect of a setting depends on your hardware, Windows build, and workload. Review the sources in **Details** and compare the same workload before and after a change if you want to measure its effect.
 
 ### Why does Windows SmartScreen / Defender flag the download?
 
-optimizerDuck is not code-signed because code signing certificates are expensive for open-source projects. When Windows encounters an unsigned executable downloaded from the internet, SmartScreen displays a warning by default. This is normal and does **not** mean the file is unsafe.
+OptimizingDuck is not code-signed because code signing certificates are expensive for open-source projects. When Windows encounters an unsigned executable downloaded from the internet, SmartScreen displays a warning by default. This is normal and does **not** mean the file is unsafe.
 
 To bypass, click **"More info" > "Run anyway"**. If you are still concerned:
 
@@ -239,13 +239,13 @@ When a backup is available, turn off an applied optimization or review the avail
 
 ### Does this work on Windows 10 and Windows 11?
 
-optimizerDuck provides **x64 and ARM64** executables for **Windows 10 and Windows 11**. Feature availability depends on the Windows build, hardware, and installed components.
+OptimizingDuck provides **x64 and ARM64** executables for **Windows 10 and Windows 11**. Feature availability depends on the Windows build, hardware, and installed components.
 
 ### Do I need administrator rights?
 
-Yes. optimizerDuck modifies system settings and the Windows registry, so it requires administrator privileges to run.
+Yes. OptimizingDuck modifies system settings and the Windows registry, so it requires administrator privileges to run.
 
-### Does optimizerDuck collect my data?
+### Does OptimizingDuck collect my data?
 
 No. The app contains zero telemetry, analytics, or phone-home functionality. It runs entirely offline and does not send any data anywhere.
 
@@ -262,7 +262,7 @@ Issue #29 reports a 100% reading after applying the power plan. Check CPU usage 
 
 ### The app fails to start or crashes on launch
 
-Make sure you are running as **Administrator**. optimizerDuck requires elevated privileges. If it still crashes, download the latest version from [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); an outdated build may be incompatible with your Windows version.
+Make sure you are running as **Administrator**. OptimizingDuck requires elevated privileges. If it still crashes, download the latest version from [Releases](https://github.com/itsfatduck/optimizerDuck/releases/latest); an outdated build may be incompatible with your Windows version.
 
 ### Changes don't seem to take effect after applying
 
@@ -270,7 +270,7 @@ Some optimizations require a **system restart** to apply fully. If a tweak doesn
 
 ### Revert file is missing or corrupted
 
-Revert files are stored in `%LocalAppData%\optimizerDuck\Revert\`. If a file is accidentally deleted or corrupted, you can restore it from a backup or create a **System Restore Point** beforehand as a fallback.
+Revert files are stored in `%LocalAppData%\OptimizingDuck\Revert\`. If a file is accidentally deleted or corrupted, you can restore it from a backup or create a **System Restore Point** beforehand as a fallback.
 
 ### Windows Update resets my settings
 
@@ -315,7 +315,7 @@ Bug reports, new optimizations, docs improvements, and translations are all welc
 >
 > <a href="https://discord.gg/tDUBDCYw9Q"><img src="https://discord.com/api/guilds/1091675679994675240/widget.png?style=banner2" alt="Discord Banner 2"/></a>
 
-If optimizerDuck helped your PC:
+If OptimizingDuck helped your PC:
 
 - ⭐ Star the repo
 - 💬 Join Discord for support
@@ -335,14 +335,14 @@ Bug reports, feature suggestions, translations, and sharing your experience all 
 
 ## Disclaimer
 
-optimizerDuck is provided **"as is"**, without warranty of any kind.
+OptimizingDuck is provided **"as is"**, without warranty of any kind.
 
 By using this tool, you agree that the authors are not liable for system instability, data loss, or issues caused by third-party software or user modifications.
 
 Always create a **restore point** before applying changes.
 
 > [!NOTE]
-> optimizerDuck modifies system settings and the Windows registry. Use at your own risk. We recommend backing up important data and creating a restore point before making changes.
+> OptimizingDuck modifies system settings and the Windows registry. Use at your own risk. We recommend backing up important data and creating a restore point before making changes.
 >
 > See [Terms of Service](./TERMS.md), [Privacy Policy](./PRIVACY.md), and [Disclaimer](./DISCLAIMER.md) for more information.
 
@@ -366,6 +366,6 @@ Always create a **restore point** before applying changes.
 
 [![Contributors](https://shieldcn.dev/contributors/itsfatduck/optimizerDuck.svg?title=false&preset=transparent&names=true&border=false)](https://github.com/itsfatduck/optimizerDuck/graphs/contributors)
 <br>
-[Back to top](#optimizerduck)
+[Back to top](#optimizingduck)
 
 </div>

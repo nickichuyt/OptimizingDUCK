@@ -25,5 +25,5 @@ Even small contributions make a big difference.
 [![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/itsfatduck)
 
 Please do not use issues for general support questions.
-Learn more about how to support optimizerDuck at:
+Learn more about how to support OptimizingDuck at:
 https://optimizerduck.app/docs/contribute/overview

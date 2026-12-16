@@ -2,8 +2,8 @@
 setlocal EnableExtensions EnableDelayedExpansion
 
 set "SCRIPT_DIR=%~dp0"
-set "PROJECT_PATH=%SCRIPT_DIR%optimizerDuck\optimizerDuck.csproj"
-set "TEST_PROJECT=%SCRIPT_DIR%optimizerDuck.Test\optimizerDuck.Test.csproj"
+set "PROJECT_PATH=%SCRIPT_DIR%OptimizingDuck\OptimizingDuck.csproj"
+set "TEST_PROJECT=%SCRIPT_DIR%OptimizingDuck.Test\OptimizingDuck.Test.csproj"
 set "CONFIGURATION=Release"
 set "PROFILE="
 set "ARCH=x64"
@@ -30,7 +30,7 @@ if not defined PROFILE goto :cleanup_fail
 
 echo.
 echo ========================================
-echo optimizerDuck publish
+echo OptimizingDuck publish
 echo ========================================
 echo Profile:       %PROFILE%
 echo Arch:          %ARCH%

@@ -1,0 +1,4 @@
+<Solution>
+    <Project Path="OptimizingDuck.Test/OptimizingDuck.Test.csproj" />
+    <Project Path="OptimizingDuck/OptimizingDuck.csproj" />
+</Solution>

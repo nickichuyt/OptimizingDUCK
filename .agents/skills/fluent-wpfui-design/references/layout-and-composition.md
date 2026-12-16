@@ -1,6 +1,6 @@
 # Layout, Color, and Control Composition Blueprint
 
-Architectural rules adapted from Taste Skill principles to native Windows 11 Fluent 2 and WPF-UI 4.3.0 in `optimizerDuck`. Treat every view as one cohesive system: consistent spacing rails, disciplined surface hierarchy, intentional control selection, plain copy, and quiet motion.
+Architectural rules adapted from Taste Skill principles to native Windows 11 Fluent 2 and WPF-UI 4.3.0 in `OptimizingDuck`. Treat every view as one cohesive system: consistent spacing rails, disciplined surface hierarchy, intentional control selection, plain copy, and quiet motion.
 
 ## 1. Single-System Layout and Alignment Discipline
 

@@ -42,7 +42,7 @@ Add `xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"` to XAML files.
 | `FluentWindow` | `ExtendsContentIntoTitleBar`, `WindowBackdropType` (`None`, `Auto`, `Mica`, `Acrylic`, `Tabbed`), `WindowCornerPreference` | Root window shell; pairs with `ui:TitleBar` and `WindowBackdropType="Mica"` on Windows 11. |
 | `TitleBar` | `Header`, `TrailingContent` | Custom title chrome; keep header items minimal (icon, title, version, and one or two icon buttons). |
 | `NavigationView` | `PaneDisplayMode` (`Left`, `LeftMinimal`, `LeftFluent`, `Top`, `Bottom`), `IsPaneToggleVisible`, `MenuItems`, `FooterMenuItems`, `ContentOverlay` | Primary navigation shell. Use `Top` (`ScrollableTopCompactNavigationViewItemTemplate`) for horizontal category tabs. |
-| `NavigationViewItem` | `Content`, `Icon`, `TargetPageType`, `InfoBadge` | Navigation entry. In `optimizerDuck`, use `controls:FilledNavigationViewItem` so active icons switch to filled glyphs. |
+| `NavigationViewItem` | `Content`, `Icon`, `TargetPageType`, `InfoBadge` | Navigation entry. In `OptimizingDuck`, use `controls:FilledNavigationViewItem` so active icons switch to filled glyphs. |
 | `BreadcrumbBar` | `Command` | Path breadcrumbs when navigation exceeds two levels. |
 | `TabView` | `TabViewItem` | User-opened or closable tab sets; prefer `NavigationView` (`Top`) for fixed category pages. |
 
@@ -54,7 +54,7 @@ Add `xmlns:ui="http://schemas.lepo.co/wpfui/2022/xaml"` to XAML files.
 | `CardExpander` | `Header`, `Icon`, `ContentPadding`, `CornerRadius` | Collapsible advanced or unsupported option groups. Keep summary text in `Header` and avoid nesting heavy trees inside. |
 | `CardAction` | `Icon`, `IsChevronVisible` | Clickable navigation or action card. Set `IsChevronVisible="False"` with a trailing `Open24` icon for external links. |
 | `Card` | `Footer`, `HasFooter` | General card container when a card needs an explicit footer region. |
-| `PassiveScrollViewer` and `DynamicScrollViewer` | Standard `ScrollViewer` properties | `PassiveScrollViewer` passes wheel events to parent scroll containers when inactive. Standard `ScrollViewer` in `optimizerDuck` attaches `SmoothScrollBehavior` globally. |
+| `PassiveScrollViewer` and `DynamicScrollViewer` | Standard `ScrollViewer` properties | `PassiveScrollViewer` passes wheel events to parent scroll containers when inactive. Standard `ScrollViewer` in `OptimizingDuck` attaches `SmoothScrollBehavior` globally. |
 
 ### Inputs and actions
 

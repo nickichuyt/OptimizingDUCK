@@ -4,11 +4,11 @@
 
 ## 1. Acceptance of Terms
 
-By downloading, installing, or using **optimizerDuck** (the "Application"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Application.
+By downloading, installing, or using **OptimizingDuck** (the "Application"), you agree to be bound by these Terms of Service. If you do not agree, do not use the Application.
 
 ## 2. Free & Open Source
 
-optimizerDuck is a **completely free and open-source** project licensed under the [GNU General Public License v3.0](./LICENSE). You are free to:
+OptimizingDuck is a **completely free and open-source** project licensed under the [GNU General Public License v3.0](./LICENSE). You are free to:
 
 - ✅ Use the Application in compliance with applicable laws and regulations.
 - ✅ **Study** the source code
@@ -60,7 +60,7 @@ Before applying any optimizations, we strongly recommend:
 
 ## 7. Third-Party Content
 
-optimizerDuck may reference or interact with:
+OptimizingDuck may reference or interact with:
 
 - Windows operating system components
 - Third-party software installed on your system
@@ -82,8 +82,8 @@ For questions about these Terms:
 
 - 🐛 Open an [Issue](https://github.com/itsfatduck/optimizerDuck/issues)
 - 💬 Join our [Discord](https://discord.gg/tDUBDCYw9Q)
-- 🌐 Visit [optimizerduck.app](https://optimizerduck.app/)
+- 🌐 Visit [optimizingduck.app](https://optimizerduck.app/)
 
 ---
 
-**By using optimizerDuck, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**
+**By using OptimizingDuck, you acknowledge that you have read, understood, and agree to be bound by these Terms of Service.**

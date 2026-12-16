@@ -40,12 +40,12 @@ public class ThemeAccentContrastTests
             App.RefreshAccentBrushes(window.Resources, ApplicationTheme.Dark);
 
             Assert.Equal(
-                Color.FromRgb(255, 247, 200),
+                Color.FromRgb(200, 248, 250),
                 Assert.IsType<SolidColorBrush>(button.Background).Color
             );
             Assert.Equal(Colors.Black, Assert.IsType<SolidColorBrush>(button.Foreground).Color);
             Assert.Equal(
-                Color.FromRgb(255, 247, 200),
+                Color.FromRgb(200, 248, 250),
                 Assert.IsType<SolidColorBrush>(hyperlink.Foreground).Color
             );
 
@@ -56,9 +56,9 @@ public class ThemeAccentContrastTests
             var lightFg = Assert.IsType<SolidColorBrush>(button.Foreground).Color;
             var lightLink = Assert.IsType<SolidColorBrush>(hyperlink.Foreground).Color;
 
-            Assert.Equal(Color.FromRgb(138, 94, 0), lightBg);
+            Assert.Equal(Color.FromRgb(0, 110, 120), lightBg);
             Assert.Equal(Colors.White, lightFg);
-            Assert.Equal(Color.FromRgb(122, 88, 0), lightLink);
+            Assert.Equal(Color.FromRgb(0, 98, 108), lightLink);
 
             Assert.True(ContrastRatio(lightFg, lightBg) >= 4.5);
             Assert.True(ContrastRatio(lightLink, Colors.White) >= 4.5);
@@ -67,7 +67,7 @@ public class ThemeAccentContrastTests
             App.RefreshAccentBrushes(window.Resources, ApplicationTheme.Dark);
 
             Assert.Equal(
-                Color.FromRgb(255, 247, 200),
+                Color.FromRgb(200, 248, 250),
                 Assert.IsType<SolidColorBrush>(button.Background).Color
             );
             Assert.Equal(Colors.Black, Assert.IsType<SolidColorBrush>(button.Foreground).Color);

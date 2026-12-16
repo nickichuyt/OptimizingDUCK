@@ -10,7 +10,8 @@ dir=$(dirname "$0")
 "$objdump" -p "$exe" | awk '
     /DLL Name:/ { dll = toupper($3); next }
     /^$/ { dll = "" }
-    dll != "" && NF >= 3 && $1 ~ /^[0-9a-f]+$/ && $3 !~ /^0+$/ { print dll ":" $3 }
+    # Binutils versions differ in their hint/ordinal columns; the name is always last.
+    dll != "" && NF >= 3 && $1 ~ /^[0-9a-f]+$/ && $NF !~ /^[0-9a-f]+$/ { print dll ":" $NF }
 ' | sort -u > "$dir/build/imports.txt"
 
 if unknown=$(comm -23 "$dir/build/imports.txt" "$dir/xp-imports.txt") && [ -n "$unknown" ]; then

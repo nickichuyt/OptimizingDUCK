@@ -10,8 +10,9 @@ namespace OptimizingDuck.Services.System;
 
 public class UpdaterService : IDisposable
 {
-    private const string Owner = "itsfatduck";
-    private const string Repo = "OptimizingDuck";
+    // Releases of this fork. The original project is itsfatduck/optimizerDuck.
+    private const string Owner = "nickichuyt";
+    private const string Repo = "OptimizingDUCK";
 
     /// <summary>The URL to the latest release page on GitHub.</summary>
     public const string LatestReleaseUrl = $"https://github.com/{Owner}/{Repo}/releases/latest";

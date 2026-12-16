@@ -93,7 +93,7 @@ jobs:
         run: |
           $tag = "${{ steps.get_version.outputs.tag }}"
           $owner = "${{ github.repository_owner }}"
-          $repo = "OptimizingDuck"
+          $repo = "${{ github.event.repository.name }}"
           $targetAssets = @(
             "OptimizingDuck-Windows-x64-${{ steps.get_version.outputs.version }}.exe",
             "OptimizingDuck-Windows-arm64-${{ steps.get_version.outputs.version }}.exe"
